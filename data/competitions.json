@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:43:21.083Z",
+  "generatedAt": "2026-11-29T19:02:40.441Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8323,6 +8323,20 @@
       "lat": 48.8356649,
       "lon": 2.240206,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95411"
+    },
+    {
+      "id": "95562",
+      "nom": "Championnat de l’Yonne Masters OPEN",
+      "ville": "AVALLON",
+      "dateDebut": "2026-12-05",
+      "dateFin": "2026-12-05",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 47.4885365,
+      "lon": 3.9070658,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95562"
     },
     {
       "id": "95501",

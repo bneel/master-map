@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-11-28T22:42:58.375Z",
+  "generatedAt": "2026-11-29T19:02:16.797Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-11-29T19:02:16.797Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-11-28T22:42:58.375Z",
       "counts": {
@@ -472,17 +480,33 @@
         "removed": 0,
         "updated": 0
       }
-    },
-    {
-      "scrapedAt": "2026-10-30T16:57:15.499Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
     }
   ],
   "runs": [
+    {
+      "scrapedAt": "2026-11-29T19:02:16.797Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 0
+      },
+      "added": [
+        {
+          "id": "95562",
+          "nom": "Championnat de l’Yonne Masters OPEN",
+          "ville": "AVALLON",
+          "dateDebut": "2026-12-05",
+          "dateFin": "2026-12-05",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95562"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    },
     {
       "scrapedAt": "2026-11-24T21:00:49.062Z",
       "counts": {
