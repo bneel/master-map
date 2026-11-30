@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-11-29T23:01:25.680Z",
+  "generatedAt": "2026-11-30T23:56:48.873Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-11-30T23:56:48.873Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 2
+      }
+    },
     {
       "scrapedAt": "2026-11-29T23:01:25.680Z",
       "counts": {
@@ -464,25 +472,60 @@
         "removed": 0,
         "updated": 0
       }
-    },
-    {
-      "scrapedAt": "2026-10-31T20:25:22.055Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
-    },
-    {
-      "scrapedAt": "2026-10-31T15:58:05.317Z",
-      "counts": {
-        "added": 2,
-        "removed": 0,
-        "updated": 0
-      }
     }
   ],
   "runs": [
+    {
+      "scrapedAt": "2026-11-30T23:56:48.873Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 2
+      },
+      "added": [
+        {
+          "id": "95479",
+          "nom": "SE RE-MAITRE À L'EAU",
+          "ville": "VILLEMOMBLE",
+          "dateDebut": "2026-12-04",
+          "dateFin": "2026-12-04",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95479"
+        }
+      ],
+      "removed": [],
+      "updated": [
+        {
+          "id": "95396",
+          "nom": "7e Meeting Maîtres",
+          "ville": "FLEURY-LES-AUBRAIS",
+          "dateDebut": "2026-11-28",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "7ème Meeting Maîtres",
+              "to": "7e Meeting Maîtres"
+            }
+          ]
+        },
+        {
+          "id": "95113",
+          "nom": "4e Meeting des Maitres de Montchanin Natation",
+          "ville": "MONTCHANIN",
+          "dateDebut": "2026-11-28",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "4e Meeting des Maitres Montchanin Natation",
+              "to": "4e Meeting des Maitres de Montchanin Natation"
+            }
+          ]
+        }
+      ]
+    },
     {
       "scrapedAt": "2026-11-29T19:02:16.797Z",
       "counts": {

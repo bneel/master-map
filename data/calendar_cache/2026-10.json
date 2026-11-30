@@ -1,0 +1,1388 @@
+{
+  "savedAt": "2026-11-30T23:56:49.561Z",
+  "year": 2026,
+  "month": 10,
+  "count": 230,
+  "raw": [
+    {
+      "competitionId": "92971",
+      "niveau": "R",
+      "libelle": "Meeting Avenirs #2 - PIRAE",
+      "dateIso": "2026-10-03"
+    },
+    {
+      "competitionId": "92972",
+      "niveau": "R",
+      "libelle": "Meeting MP  - PIRAE",
+      "dateIso": "2026-10-03"
+    },
+    {
+      "competitionId": "94487",
+      "niveau": "D",
+      "libelle": "Plot n°4 - U11 - BELLEGARDE-SUR-VALSERINE",
+      "dateIso": "2026-10-03"
+    },
+    {
+      "competitionId": "94419",
+      "niveau": "D",
+      "libelle": "3e Meeting Parisien de l'Avenir - PARIS",
+      "dateIso": "2026-10-03"
+    },
+    {
+      "competitionId": "94471",
+      "niveau": "D",
+      "libelle": "Meeting Dauphins de Saint-Louis - SAINT-LOUIS",
+      "dateIso": "2026-10-03"
+    },
+    {
+      "competitionId": "92489",
+      "niveau": "R",
+      "libelle": "Animation 25m - Circuit Combiné N2 - MONT-DORE",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94476",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Demi-fond - ORLÉANS",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94438",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 1ère Journée - ARMENTIÈRES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94439",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée des Maîtres - ARMENTIÈRES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94511",
+      "niveau": "D",
+      "libelle": "Meeting Sprint - AUXERRE",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94613",
+      "niveau": "D",
+      "libelle": "Pré-saison Départementale Juniors/Séniors - AVRILLÉ",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94658",
+      "niveau": "D",
+      "libelle": "Pré-saison U11 à U13 - BLAIN",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94427",
+      "niveau": "D",
+      "libelle": "Journée Sprint - DOLE",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94562",
+      "niveau": "D",
+      "libelle": "Pré-saison Vendée - FONTENAY-LE-COMTE",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94675",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - GIGEAN",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94676",
+      "niveau": "D",
+      "libelle": "Meeting Sprint Avenirs (2015)/Benjamins/Juniors/ Seniors - GIGEAN",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94677",
+      "niveau": "D",
+      "libelle": "Meeting Sprint Masters - GIGEAN",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94436",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 1ère Journée - GRAVELINES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94437",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée des Maîtres - GRAVELINES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94662",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux U15 - LANEUVEVILLE-DEVANT-NANCY",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94656",
+      "niveau": "D",
+      "libelle": "Championnat Départemental U12/U13 - 1ère Etape - LOCHES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94440",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 1ère Journée - MARCQ-EN-BAROEUL",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94541",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - MELUN",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94396",
+      "niveau": "D",
+      "libelle": "Meeting Sprint du Gard - NÎMES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94442",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 1ère Journée - ROUBAIX",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94443",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée des Maîtres - ROUBAIX",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94444",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 1ère Journée - SAINT-SAULVE",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94445",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée des Maîtres - SAINT-SAULVE",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94431",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 1ère Journée - SOMAIN",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94637",
+      "niveau": "D",
+      "libelle": "Trophée des 4 nages - U12/U13 & U14 et + - TOULON",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94421",
+      "niveau": "D",
+      "libelle": "Meeting de Reprise - TOULOUSE",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94590",
+      "niveau": "D",
+      "libelle": "Compétition de reprise - TROYES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94591",
+      "niveau": "D",
+      "libelle": "Challenge avenirs 1 - TROYES",
+      "dateIso": "2026-10-04"
+    },
+    {
+      "competitionId": "94424",
+      "niveau": "D",
+      "libelle": "3e soirée départementale Maîtres - COUTANCES",
+      "dateIso": "2026-10-06"
+    },
+    {
+      "competitionId": "94469",
+      "niveau": "I",
+      "libelle": "34e Meeting International de Saint-Dizier - SAINT-DIZIER",
+      "dateIso": "2026-10-09"
+    },
+    {
+      "competitionId": "94504",
+      "niveau": "N",
+      "libelle": "Open des Alpes 2026 - GRENOBLE",
+      "dateIso": "2026-10-09"
+    },
+    {
+      "competitionId": "94402",
+      "niveau": "R",
+      "libelle": "Challenge des Mini Champions 10/11 ans - Zone Nord/Est - BRAS-PANON",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94579",
+      "niveau": "R",
+      "libelle": "27e Meeting de l'ACC - CHERBOURG-EN-COTENTIN",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94533",
+      "niveau": "R",
+      "libelle": "Little Big Meeting 9e Edition - Samedi - LORIENT",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "92983",
+      "niveau": "R",
+      "libelle": "Interclubs U15 - Juniors 1&2 - PIRAE",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94463",
+      "niveau": "R",
+      "libelle": "Meeting Régional de Cergy-Pontoise Natation - PONTOISE",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94405",
+      "niveau": "R",
+      "libelle": "Challenge des Mini Champions 10/11 ans - Zone Sud - SAINT-LEU",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94566",
+      "niveau": "D",
+      "libelle": "Pré-saison - ALLONNES",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94532",
+      "niveau": "D",
+      "libelle": "1er Meeting Caen la Mer - Juniors/Séniors - CAEN",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94554",
+      "niveau": "D",
+      "libelle": "28e Meeting de la Vallée - CHEVREUSE",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94220",
+      "niveau": "D",
+      "libelle": "Coupe Luc Ricordeau - COUERON",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94478",
+      "niveau": "D",
+      "libelle": "Meeting Sprint de Font-Romeu - FONT-ROMEU",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94499",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée - L'HAŸ-LES-ROSES",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94575",
+      "niveau": "D",
+      "libelle": "Pré-saisons 2026 U11 (Avenirs) - LAVAL",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94576",
+      "niveau": "D",
+      "libelle": "Pré-saisons 2026 - U12 à Séniors (BJS) - LAVAL",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94551",
+      "niveau": "D",
+      "libelle": "C'est la Rentrée ! - MIMIZAN",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94610",
+      "niveau": "D",
+      "libelle": "Challenge Avenirs N°3 - U11  - MONTCHANIN",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94397",
+      "niveau": "D",
+      "libelle": "Journées Automne 1 - 2015 et avant - NÎMES",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94399",
+      "niveau": "D",
+      "libelle": "17e Meeting de l'EANV - NOGENT-SUR-OISE",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94400",
+      "niveau": "D",
+      "libelle": "17e Meeting de l'EANV - Finales - NOGENT-SUR-OISE",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94072",
+      "niveau": "D",
+      "libelle": "15e Meeting de l'ASSJ Vienne Glane - SAINT-JUNIEN",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94434",
+      "niveau": "D",
+      "libelle": "2e Meeting du Tricastin - SAINT-PAUL-TROIS-CHÂTEAUX",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94628",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux U15 - SORBIERS",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94629",
+      "niveau": "D",
+      "libelle": "U11 N°1 - SORBIERS",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94612",
+      "niveau": "D",
+      "libelle": "Soirée des Maîtres - TAVERNY",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94632",
+      "niveau": "D",
+      "libelle": "Médailles du TOAC 2026 - Etape 2 - TOULOUSE",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94492",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée du NVB - VILLEFRANCHE-SUR-SAÔNE",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94777",
+      "niveau": "D",
+      "libelle": "Interclubs U15 de l'Essonne - VIRY-CHATILLON",
+      "dateIso": "2026-10-10"
+    },
+    {
+      "competitionId": "94726",
+      "niveau": "R",
+      "libelle": "Challenge Armand Deroche - AJACCIO",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94404",
+      "niveau": "R",
+      "libelle": "Challenge des Mini Champions 10-11 ans - Zone Ouest - LA POSSESSION",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94406",
+      "niveau": "R",
+      "libelle": "Match #1 U12+ Zone Est/Nord/Ouest - LE PORT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94534",
+      "niveau": "R",
+      "libelle": "Little Big Meeting 9e Edition - Dimanche - LORIENT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94477",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs U15 - ROMORANTIN-LANTHENAY",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94411",
+      "niveau": "R",
+      "libelle": "Match #1 U12+ - Zone Sud - SAINT-PHILIPPE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94512",
+      "niveau": "D",
+      "libelle": "Challenge du Coquelicot - ALBERT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94398",
+      "niveau": "D",
+      "libelle": "Journées d'Automne 2 - 2015 et avant - ALES",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94420",
+      "niveau": "D",
+      "libelle": "2e Journée Départementale  - AURILLAC",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94742",
+      "niveau": "D",
+      "libelle": "6e Journée Qualificative - Pyrénées-Atlantiques - BAYONNE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94510",
+      "niveau": "D",
+      "libelle": "Meeting de Reprise CD90 - BELFORT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94552",
+      "niveau": "D",
+      "libelle": "C'est la Rentrée ! - BISCARROSSE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94804",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée - BRIANCON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94264",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée des Alpes Maritimes - U11 à U13 - CARROS",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94265",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée des Alpes Maritimes - U9 & U10 - CARROS",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94540",
+      "niveau": "D",
+      "libelle": "Pré-saison - CAVAILLON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94679",
+      "niveau": "D",
+      "libelle": "1er Meeting de l'Indre et 1er Challenge - U13 - CHÂTEAUROUX",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94568",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée - CHÂTELLERAULT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94795",
+      "niveau": "D",
+      "libelle": "Meeting CD34 de Rentrée U11/ Seniors - CLERMONT-L'HÉRAULT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94796",
+      "niveau": "D",
+      "libelle": "Meeting CD34 de Rentrée Masters - CLERMONT-L'HÉRAULT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94111",
+      "niveau": "D",
+      "libelle": "Open Haute-Savoie - U12 & plus - CLUSES",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94756",
+      "niveau": "D",
+      "libelle": "Interclubs U15 du Finistère - CONCARNEAU",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94689",
+      "niveau": "D",
+      "libelle": "Natathlon Avenirs - Étape 1 - DACHSTEIN",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94690",
+      "niveau": "D",
+      "libelle": "Challenge Avenirs - Etape 1 - DACHSTEIN",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94797",
+      "niveau": "D",
+      "libelle": "Journée d’Automne Avenirs - DECIZE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94798",
+      "niveau": "D",
+      "libelle": "Journée d’Automne Benjamins & + - DECIZE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94663",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux - U14/U15 - DINAN",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94664",
+      "niveau": "D",
+      "libelle": "1/2 Fond + DAE-1 - DINAN",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94724",
+      "niveau": "D",
+      "libelle": "Pré-saison - EYSINES",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94565",
+      "niveau": "D",
+      "libelle": "17e Meeting EDF Transfrontières Ardennes - GIVET",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94549",
+      "niveau": "D",
+      "libelle": "Biathlon Benjamins (U12/U13) #1 - LA CIOTAT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94550",
+      "niveau": "D",
+      "libelle": "Biathlon Avenirs #1 - Trophée FFN Avenirs #1 - LA CIOTAT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94723",
+      "niveau": "D",
+      "libelle": "PRE SAISON - LA TESTE DE BUCH - LA TESTE-DE-BUCH",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94574",
+      "niveau": "D",
+      "libelle": "Pré-saisons 2026 - Pass' Compétitions - LAVAL",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94646",
+      "niveau": "D",
+      "libelle": "Back to Swimming - LUMBRES",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94614",
+      "niveau": "D",
+      "libelle": "Pré-saison Départementale Avenirs - LYS-HAUT-LAYON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94615",
+      "niveau": "D",
+      "libelle": "Pré-saison Départementale Benjamins - LYS-HAUT-LAYON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94729",
+      "niveau": "D",
+      "libelle": "Journée d'Automne 71 - MÂCON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94560",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée - MEAUX",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94659",
+      "niveau": "D",
+      "libelle": "Pré-saison - U9/U10 - NANTES",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94759",
+      "niveau": "D",
+      "libelle": "Demi-fond Départemental (25m) - NOTRE-DAME-DE-GRAVENCHON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94762",
+      "niveau": "D",
+      "libelle": "Demi-fond Départemental (50m) - NOTRE-DAME-DE-GRAVENCHON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94844",
+      "niveau": "D",
+      "libelle": "Demi-fond Départemental Maitres (50m) - NOTRE-DAME-DE-GRAVENCHON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94488",
+      "niveau": "D",
+      "libelle": "Meeting Départemental U12 et + - OYONNAX",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94489",
+      "niveau": "D",
+      "libelle": "Interclubs - U15 - OYONNAX",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94736",
+      "niveau": "D",
+      "libelle": "MEETING DE LA BOGUE - REDON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94494",
+      "niveau": "D",
+      "libelle": "5e Journée - U9 à U11 - RIOM",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94558",
+      "niveau": "D",
+      "libelle": "Intersport Swim Tour Joqua 5 - SAINT-ASTIER",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94631",
+      "niveau": "D",
+      "libelle": "U16/Séniors - U15 & U13 - N°1 - SAINT-ÉTIENNE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94263",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée des Alpes-Maritimes - U11 à U13 - SAINT-LAURENT-DU-VAR",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94266",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée des Alpes-Maritimes - U9/U10 - SAINT-LAURENT-DU-VAR",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94790",
+      "niveau": "D",
+      "libelle": "Journée du Sprint - SAINTES",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94711",
+      "niveau": "D",
+      "libelle": "Inter-clubs du CNC - SECLIN",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94482",
+      "niveau": "D",
+      "libelle": "Journée du CD57 - Mémorial Michel Steier - THIONVILLE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94508",
+      "niveau": "D",
+      "libelle": "10e Meeting des Leuques - TOUL",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94737",
+      "niveau": "D",
+      "libelle": "Trophée 4 Nageurs - Avenirs - TOULON",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94422",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - TOULOUSE",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94418",
+      "niveau": "D",
+      "libelle": "Meeting Top Chrono 2026 du COV - VERNOUILLET",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94545",
+      "niveau": "D",
+      "libelle": "JOQUA 3 - VILLENEUVE-SUR-LOT",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94763",
+      "niveau": "D",
+      "libelle": "Interclubs CD43 - U11 - YSSINGEAUX",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94764",
+      "niveau": "D",
+      "libelle": "Interclubs CD43 - 15 - YSSINGEAUX",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94780",
+      "niveau": "D",
+      "libelle": "Challenge TC 50M - YSSINGEAUX",
+      "dateIso": "2026-10-11"
+    },
+    {
+      "competitionId": "94799",
+      "niveau": "D",
+      "libelle": "Meeting d'Automne de Paris - PARIS",
+      "dateIso": "2026-10-16"
+    },
+    {
+      "competitionId": "94364",
+      "niveau": "R",
+      "libelle": "Championnats de Normandie Interclubs U15 (14 & 15 ans) - ARGENTAN",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94904",
+      "niveau": "R",
+      "libelle": "Championnat de Guyane en Grand Bassin - CAYENNE",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94461",
+      "niveau": "R",
+      "libelle": "11e Meeting de Lagny-sur-Marne - LAGNY-SUR-MARNE",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94536",
+      "niveau": "R",
+      "libelle": "20e Meeting Annie Boyet - LONS-LE-SAUNIER",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94473",
+      "niveau": "R",
+      "libelle": "7e Meeting d'Olivet - OLIVET",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94462",
+      "niveau": "R",
+      "libelle": "14e Saint-Michel Sprint - SAINT-MICHEL-SUR-ORGE",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94519",
+      "niveau": "D",
+      "libelle": "Demi-fond - AIX-LES-BAINS",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94543",
+      "niveau": "D",
+      "libelle": "Meeting U11 -1ère Journée  - ALBI",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94683",
+      "niveau": "D",
+      "libelle": "3e District Sud - AVRANCHES",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94860",
+      "niveau": "D",
+      "libelle": "Challenge U11 - BLOIS",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94713",
+      "niveau": "D",
+      "libelle": "Open de Rentrée Avenirs surclassés/Benjamins/Juniors/Séniors - BOBIGNY",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94714",
+      "niveau": "D",
+      "libelle": "Open de Rentrée Maîtres - BOBIGNY",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94743",
+      "niveau": "D",
+      "libelle": "MCA 6 - Bordeaux Judaique - BORDEAUX",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94625",
+      "niveau": "D",
+      "libelle": "Interclubs U15  (Juniors 1 et 2) - CRÉTEIL",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94648",
+      "niveau": "D",
+      "libelle": "Interclubs U15 (Juniors 1 et 2) Mixtes - CRÉTEIL",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94824",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs U15 - CRÉTEIL",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94845",
+      "niveau": "D",
+      "libelle": "XII Meeting Pré-interclubs - ERSTEIN",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94638",
+      "niveau": "D",
+      "libelle": "1er Meeting Caen la Mer - Avenirs/Benjamins - HÉROUVILLE-SAINT-CLAIR",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94538",
+      "niveau": "D",
+      "libelle": "Circuit Claude Boulommier - Etape 1 - JOIGNY",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94650",
+      "niveau": "D",
+      "libelle": "1ère Journée Pré-saison - LOUVIERS",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94851",
+      "niveau": "D",
+      "libelle": "Trophée U11 - MANTES-LA-VILLE",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94267",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - NICE",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94268",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux des Maîtres 06 & 83 - NICE",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94739",
+      "niveau": "D",
+      "libelle": "Meeting du CSG - NOTRE-DAME-DE-GRAVENCHON",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94880",
+      "niveau": "D",
+      "libelle": "Journée Départementale Avenirs 1 - ONET-LE-CHÂTEAU",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94932",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Maîtres Open - ONET-LE-CHÂTEAU",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94500",
+      "niveau": "D",
+      "libelle": "5e Meeting Eric Aubert - PUTEAUX",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94802",
+      "niveau": "D",
+      "libelle": "Championnats du Finistère Automne - Web Confront@tion - QUIMPER",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94502",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée - RUEIL-MALMAISON",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94684",
+      "niveau": "D",
+      "libelle": "3e District Centre - SAINT-LÔ",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94630",
+      "niveau": "D",
+      "libelle": "Meeting Départemental du Sprint - SAINT-PRIEST",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94556",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Juniors/Séniors #6-2026 - TOULOUSE",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94640",
+      "niveau": "D",
+      "libelle": "10e Meeting d'Automne du Club Yerrois Natation - YERRES",
+      "dateIso": "2026-10-17"
+    },
+    {
+      "competitionId": "94793",
+      "niveau": "R",
+      "libelle": "Interclubs U15 - LA ROCHE-SUR-YON",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94850",
+      "niveau": "R",
+      "libelle": "Remplaçants IC U15 - LA ROCHE-SUR-YON",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94537",
+      "niveau": "R",
+      "libelle": "20e Meeting Annie Boyet (Maîtres) - LONS-LE-SAUNIER",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94464",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - AIXE-SUR-VIENNE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94466",
+      "niveau": "D",
+      "libelle": "Tournoi des Citrouilles #3 - AIXE-SUR-VIENNE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94622",
+      "niveau": "D",
+      "libelle": "Meeting Maîtres 1 - ALBI",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94647",
+      "niveau": "D",
+      "libelle": "Circuit Interdépartemental 1 - ALBI",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94376",
+      "niveau": "D",
+      "libelle": "Interclubs U15 78/95 - ARGENTEUIL",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94555",
+      "niveau": "D",
+      "libelle": "Intersport Swim Tour JOQUA 6 - BERGERAC",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94744",
+      "niveau": "D",
+      "libelle": "MCA 6 - Bordeaux Tissot - BORDEAUX",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94573",
+      "niveau": "D",
+      "libelle": "4e Meeting Open de Bressuire - BRESSUIRE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94685",
+      "niveau": "D",
+      "libelle": "U11 Automne  - CARENTAN",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94863",
+      "niveau": "D",
+      "libelle": "Circuit Avenirs - Plot 1 - CHASSENEUIL-SUR-BONNIEURE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94864",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - CHASSENEUIL-SUR-BONNIEURE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94865",
+      "niveau": "D",
+      "libelle": "Circuit Départemental - CHASSENEUIL-SUR-BONNIEURE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94862",
+      "niveau": "D",
+      "libelle": "Challenge de Rentrée 2026 - CHÂTEAUDUN",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94447",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 2e Journée - DENAIN",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94712",
+      "niveau": "D",
+      "libelle": "Prise de temps de Rentrée - DENAIN",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94758",
+      "niveau": "D",
+      "libelle": "Trophée Avenirs - 5e Journée - DIVION",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94450",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 2e Journée - DOUAI",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94446",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 2e Journée - DUNKERQUE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94451",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 2e Journée - ESTAIRES",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94893",
+      "niveau": "D",
+      "libelle": "Circuit Départemental Avenirs d'Automne - LA SUZE-SUR-SARTHE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94752",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée - LAON",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94745",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - Gironde - LORMONT",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94951",
+      "niveau": "D",
+      "libelle": "Circuit 50 mètres - LORMONT",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94448",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 2e Journée - MARCQ-EN-BAROEUL",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94849",
+      "niveau": "D",
+      "libelle": "Pré-saison Juniors/Séniors - MARTIGUES",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94435",
+      "niveau": "D",
+      "libelle": "Swimming Squad Challenge - MONTELIMAR",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94757",
+      "niveau": "D",
+      "libelle": "Trophée Avenirs - 5e Journée - MONTREUIL-SUR-MER",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94709",
+      "niveau": "D",
+      "libelle": "Journée Départementale TC - MOULINS",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94539",
+      "niveau": "D",
+      "libelle": "Natathlon Avenirs – Plot 1 - MULHOUSE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94503",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée - NANTERRE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94269",
+      "niveau": "D",
+      "libelle": "Meeting de Rentrée des Alpes-Maritimes U14 et plus - NICE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94842",
+      "niveau": "D",
+      "libelle": "Trophée U11 - NOIDANS-LÈS-VESOUL",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94881",
+      "niveau": "D",
+      "libelle": "Journée Départementale Benjamins/Juniors/Séniors - ONET-LE-CHÂTEAU",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94660",
+      "niveau": "D",
+      "libelle": "100 Maitres d'Automne 2026 - POISSY",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94567",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - POITIERS",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94891",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - course des remplaçants - POITIERS",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94767",
+      "niveau": "D",
+      "libelle": "Journée Pré-saison Open - REMIREMONT",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94449",
+      "niveau": "D",
+      "libelle": "Critérium de Rentrée - 2e Journée - ROUBAIX",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94479",
+      "niveau": "D",
+      "libelle": "Journée U11 - 1/7 - SAINT-ESTÈVE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94778",
+      "niveau": "D",
+      "libelle": "15e Meeting de Sassenage  - SASSENAGE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94784",
+      "niveau": "D",
+      "libelle": "Meeting Départemental - TARBES",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94785",
+      "niveau": "D",
+      "libelle": "Médailles du TOAC - 2e Etape - TARBES",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94643",
+      "niveau": "D",
+      "libelle": "Meeting Virginie Boudjema - THIERS",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94557",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Maîtres #3-2026 - TOULOUSE",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94909",
+      "niveau": "D",
+      "libelle": "Demi-fond 55 OPEN - VERDUN",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94911",
+      "niveau": "D",
+      "libelle": "DEMI-FONDS 55 OPEN DES maitres - VERDUN",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "94531",
+      "niveau": "D",
+      "libelle": "Meeting de Vitry-le-François - VITRY-LE-FRANÇOIS",
+      "dateIso": "2026-10-18"
+    },
+    {
+      "competitionId": "93974",
+      "niveau": "R",
+      "libelle": "12e Meeting de Natation du CN Fougères Agglomération - FOUGÈRES",
+      "dateIso": "2026-10-23"
+    },
+    {
+      "competitionId": "94635",
+      "niveau": "R",
+      "libelle": "Meeting de la ville de Grand-Quevilly - GRAND-QUEVILLY",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "94889",
+      "niveau": "R",
+      "libelle": "Challenge Perf 32 - LE LAMENTIN",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "95068",
+      "niveau": "R",
+      "libelle": "Meeting 4G IMUA PPT - PAPEETE",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "94721",
+      "niveau": "R",
+      "libelle": "4e Meeting du ROC Natation - LNA Challenge - ROYAN",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "94773",
+      "niveau": "D",
+      "libelle": "15e Meeting Open Côte d'Opale/Pas-de-Calais - BERCK",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "94490",
+      "niveau": "D",
+      "libelle": "13e Meeting de la Trouille - LANNION",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "94592",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs U15 - Drôme/Ardèche - VALENCE",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "94593",
+      "niveau": "D",
+      "libelle": "Coupe Départementale - Drôme/Ardèche - VALENCE",
+      "dateIso": "2026-10-24"
+    },
+    {
+      "competitionId": "94412",
+      "niveau": "R",
+      "libelle": "Challenge des Maîtres #1 - SAINT-PIERRE",
+      "dateIso": "2026-10-25"
+    },
+    {
+      "competitionId": "94935",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - Pyrénées-Atlantiques - LONS",
+      "dateIso": "2026-10-25"
+    },
+    {
+      "competitionId": "94937",
+      "niveau": "D",
+      "libelle": "Interclubs U15 - Équipes mixtes et Remplaçants (Poule 64) - LONS",
+      "dateIso": "2026-10-25"
+    },
+    {
+      "competitionId": "94384",
+      "niveau": "D",
+      "libelle": "2e Journée Pré-saison - PONT-SAINT-PIERRE",
+      "dateIso": "2026-10-25"
+    },
+    {
+      "competitionId": "94843",
+      "niveau": "D",
+      "libelle": "Championnats de France Militaire de Natation 2026 - MONTAUBAN",
+      "dateIso": "2026-10-27"
+    },
+    {
+      "competitionId": "94430",
+      "niveau": "N",
+      "libelle": "20e Championnats de France Elite en petit bassin - ANGERS",
+      "dateIso": "2026-10-29"
+    },
+    {
+      "competitionId": "94673",
+      "niveau": "R",
+      "libelle": "Meeting Régional Choletais - CHOLET",
+      "dateIso": "2026-10-30"
+    },
+    {
+      "competitionId": "94722",
+      "niveau": "R",
+      "libelle": "8e Meeting X'Eau Grand Cognac - LNA Conférence - COGNAC",
+      "dateIso": "2026-10-30"
+    },
+    {
+      "competitionId": "94846",
+      "niveau": "R",
+      "libelle": "5e Meeting International de Nouméa - NOUMÉA",
+      "dateIso": "2026-10-30"
+    },
+    {
+      "competitionId": "94959",
+      "niveau": "D",
+      "libelle": "7e Meeting des Maîtres de Ventadour - ÉGLETONS",
+      "dateIso": "2026-10-31"
+    },
+    {
+      "competitionId": "94452",
+      "niveau": "D",
+      "libelle": "Championnat du Nord Open (Web Confront@tion) Hiver 25m - SAINT-POL-SUR-MER",
+      "dateIso": "2026-10-31"
+    },
+    {
+      "competitionId": "94453",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Hiver des Maîtres - SAINT-POL-SUR-MER",
+      "dateIso": "2026-10-31"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:01:47.501Z",
+  "generatedAt": "2026-11-30T23:57:11.969Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8228,7 +8228,7 @@
     },
     {
       "id": "95396",
-      "nom": "7ème Meeting Maîtres",
+      "nom": "7e Meeting Maîtres",
       "ville": "FLEURY-LES-AUBRAIS",
       "dateDebut": "2026-11-28",
       "dateFin": "2026-11-28",
@@ -8270,7 +8270,7 @@
     },
     {
       "id": "95113",
-      "nom": "4e Meeting des Maitres Montchanin Natation",
+      "nom": "4e Meeting des Maitres de Montchanin Natation",
       "ville": "MONTCHANIN",
       "dateDebut": "2026-11-28",
       "dateFin": "2026-11-28",
@@ -8309,6 +8309,20 @@
       "lat": 46.4555953,
       "lon": -1.1645595,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95306"
+    },
+    {
+      "id": "95479",
+      "nom": "SE RE-MAITRE À L'EAU",
+      "ville": "VILLEMOMBLE",
+      "dateDebut": "2026-12-04",
+      "dateFin": "2026-12-04",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 48.881886,
+      "lon": 2.5076181,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95479"
     },
     {
       "id": "95411",
