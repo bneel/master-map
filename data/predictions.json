@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:33:40.584Z",
+  "generatedAt": "2026-12-02T14:21:33.264Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
@@ -59,33 +59,6 @@
         "SAINT-FLORENTIN",
         "MIGENNES",
         "AUXERRE"
-      ]
-    },
-    {
-      "id": "habituelle-V_CARQUEFOU_D-2026-12",
-      "type": "ville",
-      "nom": "4e Meeting Maîtres de l'AS Carquefou",
-      "ville": "CARQUEFOU",
-      "lat": 47.2971979,
-      "lon": -1.4921233,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "12",
-      "monthLabel": "décembre",
-      "moment": "début",
-      "expectedDate": "2026-12-07",
-      "dispersionDays": 5,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025",
-        "2023-2024"
-      ],
-      "consecutiveStreak": 3,
-      "seasonsLabel": "2026, 2025, 2024",
-      "recentCities": [
-        "CARQUEFOU"
       ]
     },
     {

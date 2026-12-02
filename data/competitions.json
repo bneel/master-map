@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:33:40.524Z",
+  "generatedAt": "2026-12-02T14:21:33.215Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8365,6 +8365,20 @@
       "lat": 44.5808234,
       "lon": 2.0696065,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95501"
+    },
+    {
+      "id": "95232",
+      "nom": "5e Meeting Maîtres de l'AS Carquefou",
+      "ville": "CARQUEFOU",
+      "dateDebut": "2026-12-05",
+      "dateFin": "2026-12-05",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 47.2971979,
+      "lon": -1.4921233,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95232"
     },
     {
       "id": "95058",

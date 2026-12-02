@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-02T08:33:16.881Z",
+  "generatedAt": "2026-12-02T14:21:08.693Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-02T14:21:08.693Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-12-02T08:33:16.881Z",
       "counts": {
@@ -475,6 +483,30 @@
     }
   ],
   "runs": [
+    {
+      "scrapedAt": "2026-12-02T14:21:08.693Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 0
+      },
+      "added": [
+        {
+          "id": "95232",
+          "nom": "5e Meeting Maîtres de l'AS Carquefou",
+          "ville": "CARQUEFOU",
+          "dateDebut": "2026-12-05",
+          "dateFin": "2026-12-05",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95232"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    },
     {
       "scrapedAt": "2026-12-02T08:33:16.881Z",
       "counts": {
