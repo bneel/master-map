@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:34:50.836Z",
+  "generatedAt": "2026-12-02T08:33:40.524Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8409,6 +8409,20 @@
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95364"
     },
     {
+      "id": "95200",
+      "nom": "Championnats Départementaux Drôme Ardèche des Maîtres",
+      "ville": "ANNONAY",
+      "dateDebut": "2026-12-06",
+      "dateFin": "2026-12-06",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 45.2399639,
+      "lon": 4.6675475,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95200"
+    },
+    {
       "id": "95493",
       "nom": "journée départementale 91 - Maîtres - secteur 3",
       "ville": "BRUNOY",
@@ -8449,20 +8463,6 @@
       "lat": 48.5288442,
       "lon": 2.0153689,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95491"
-    },
-    {
-      "id": "95379",
-      "nom": "1er Circuit Hérault Masters",
-      "ville": "GIGEAN",
-      "dateDebut": "2026-12-06",
-      "dateFin": "2026-12-06",
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "lat": 43.5008343,
-      "lon": 3.7108476,
-      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95379"
     },
     {
       "id": "95492",
