@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:21:33.215Z",
+  "generatedAt": "2026-12-03T13:09:28.723Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8645,6 +8645,20 @@
       "lat": 48.0705772,
       "lon": 6.8776965,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94885"
+    },
+    {
+      "id": "95542",
+      "nom": "Championnat Départemental Hiver des Maîtres",
+      "ville": "ISSOIRE",
+      "dateDebut": "2026-12-13",
+      "dateFin": "2026-12-13",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 45.5432962,
+      "lon": 3.2501874,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95542"
     },
     {
       "id": "95329",

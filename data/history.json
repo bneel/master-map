@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-02T14:21:08.693Z",
+  "generatedAt": "2026-12-03T13:09:04.933Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-03T13:09:04.933Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-12-02T14:21:08.693Z",
       "counts": {
@@ -464,25 +472,33 @@
         "removed": 0,
         "updated": 0
       }
-    },
-    {
-      "scrapedAt": "2026-11-02T23:49:25.320Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
-    },
-    {
-      "scrapedAt": "2026-11-02T20:38:54.833Z",
-      "counts": {
-        "added": 2,
-        "removed": 0,
-        "updated": 0
-      }
     }
   ],
   "runs": [
+    {
+      "scrapedAt": "2026-12-03T13:09:04.933Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 0
+      },
+      "added": [
+        {
+          "id": "95542",
+          "nom": "Championnat Départemental Hiver des Maîtres",
+          "ville": "ISSOIRE",
+          "dateDebut": "2026-12-13",
+          "dateFin": "2026-12-13",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95542"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    },
     {
       "scrapedAt": "2026-12-02T14:21:08.693Z",
       "counts": {
