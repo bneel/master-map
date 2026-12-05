@@ -1,36 +1,8 @@
 {
-  "generatedAt": "2026-12-04T23:44:12.350Z",
+  "generatedAt": "2026-12-05T19:08:49.765Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
-    {
-      "id": "habituelle-T_D_championnat_hiver_vendee-2026-12",
-      "type": "tournant",
-      "nom": "Championnats de Vendée Hiver Maitres",
-      "ville": null,
-      "lat": 46.5712037,
-      "lon": -1.1075552,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "12",
-      "monthLabel": "décembre",
-      "moment": "début",
-      "expectedDate": "2026-12-04",
-      "dispersionDays": 11,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025",
-        "2021-2022"
-      ],
-      "consecutiveStreak": 2,
-      "seasonsLabel": "2026, 2025, 2022",
-      "recentCities": [
-        "CHANTONNAY",
-        "LUÇON"
-      ]
-    },
     {
       "id": "habituelle-T_D_championnat_yonne-2026-12",
       "type": "tournant",
