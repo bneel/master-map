@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:35:15.186Z",
+  "generatedAt": "2026-12-08T22:15:35.303Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8605,6 +8605,20 @@
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94993"
     },
     {
+      "id": "95628",
+      "nom": "maitres marches de Bretagne ( catégorie 0)  (20 à 24 ANS )",
+      "ville": "VITRE",
+      "dateDebut": "2026-12-12",
+      "dateFin": "2026-12-12",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 48.1244503,
+      "lon": -1.214331,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95628"
+    },
+    {
       "id": "94977",
       "nom": "championnats de Martinique Maîtres",
       "ville": "SCHOELCHER",
@@ -8729,6 +8743,20 @@
       "lat": 47.3593576,
       "lon": 1.1828617,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94899"
+    },
+    {
+      "id": "95633",
+      "nom": "Championnat d'Hiver des Maîtres Open",
+      "ville": "CHÂTEAU-GONTIER",
+      "dateDebut": "2027-01-10",
+      "dateFin": "2027-01-10",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 47.8263058,
+      "lon": -0.7066665,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95633"
     },
     {
       "id": "95026",

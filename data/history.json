@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-08T05:34:52.467Z",
+  "generatedAt": "2026-12-08T22:15:00.176Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-08T22:15:00.176Z",
+      "counts": {
+        "added": 2,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-12-08T05:34:52.467Z",
       "counts": {
@@ -448,25 +456,45 @@
         "removed": 0,
         "updated": 0
       }
-    },
-    {
-      "scrapedAt": "2026-11-08T21:00:37.566Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
-    },
-    {
-      "scrapedAt": "2026-11-08T16:56:32.277Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
     }
   ],
   "runs": [
+    {
+      "scrapedAt": "2026-12-08T22:15:00.176Z",
+      "counts": {
+        "added": 2,
+        "removed": 0,
+        "updated": 0
+      },
+      "added": [
+        {
+          "id": "95628",
+          "nom": "maitres marches de Bretagne ( catégorie 0)  (20 à 24 ANS )",
+          "ville": "VITRE",
+          "dateDebut": "2026-12-12",
+          "dateFin": "2026-12-12",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95628"
+        },
+        {
+          "id": "95633",
+          "nom": "Championnat d'Hiver des Maîtres Open",
+          "ville": "CHÂTEAU-GONTIER",
+          "dateDebut": "2027-01-10",
+          "dateFin": "2027-01-10",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95633"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    },
     {
       "scrapedAt": "2026-12-08T00:22:16.447Z",
       "counts": {
