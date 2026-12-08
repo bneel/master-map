@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:10:19.360Z",
+  "generatedAt": "2026-12-08T00:22:38.902Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8312,7 +8312,7 @@
     },
     {
       "id": "95479",
-      "nom": "SE RE-MAITRE À L'EAU",
+      "nom": "Se Re-Maître à l'Eau",
       "ville": "VILLEMOMBLE",
       "dateDebut": "2026-12-04",
       "dateFin": "2026-12-04",
@@ -8326,7 +8326,7 @@
     },
     {
       "id": "95411",
-      "nom": "Championnat régional des Maîtres Ile-de-France",
+      "nom": "Championnat Régional des Maîtres",
       "ville": "BOULOGNE-BILLANCOURT",
       "dateDebut": "2026-12-05",
       "dateFin": "2026-12-05",
@@ -8340,7 +8340,7 @@
     },
     {
       "id": "95562",
-      "nom": "Championnat de l’Yonne Masters OPEN",
+      "nom": "Championnat de l’Yonne Open Masters",
       "ville": "AVALLON",
       "dateDebut": "2026-12-05",
       "dateFin": "2026-12-05",
@@ -8382,7 +8382,7 @@
     },
     {
       "id": "95058",
-      "nom": "33ème Rencontre Vénissiane des Maîtres",
+      "nom": "33e Rencontre Vénissiane des Maîtres",
       "ville": "VÉNISSIEUX",
       "dateDebut": "2026-12-05",
       "dateFin": "2026-12-05",
@@ -8424,7 +8424,7 @@
     },
     {
       "id": "95200",
-      "nom": "Championnats Départementaux Drôme Ardèche des Maîtres",
+      "nom": "Championnats Départementaux Drôme/Ardèche des Maîtres",
       "ville": "ANNONAY",
       "dateDebut": "2026-12-06",
       "dateFin": "2026-12-06",
@@ -8452,7 +8452,7 @@
     },
     {
       "id": "94914",
-      "nom": "2ème Meeting de la madeleine Open des maitres",
+      "nom": "2e Meeting Open de la Madeleine des Maitres",
       "ville": "COMMERCY",
       "dateDebut": "2026-12-06",
       "dateFin": "2026-12-06",
@@ -8659,6 +8659,20 @@
       "lat": 45.5432962,
       "lon": 3.2501874,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95542"
+    },
+    {
+      "id": "95394",
+      "nom": "Masters Oceane",
+      "ville": "LE HAVRE",
+      "dateDebut": "2026-12-13",
+      "dateFin": "2026-12-13",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 49.4938975,
+      "lon": 0.1079732,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95394"
     },
     {
       "id": "95329",
