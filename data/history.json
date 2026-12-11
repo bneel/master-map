@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-11T04:13:11.948Z",
+  "generatedAt": "2026-12-11T08:24:10.371Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-11T08:24:10.371Z",
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-12-11T04:13:11.948Z",
       "counts": {
