@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:41:40.375Z",
+  "generatedAt": "2026-12-11T04:13:34.481Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8687,6 +8687,20 @@
       "lat": 49.4938975,
       "lon": 0.1079732,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95394"
+    },
+    {
+      "id": "95554",
+      "nom": "CHAMPIONNATS DEPARTEMENTAUX MASTERS HIVER",
+      "ville": "LE LUDE",
+      "dateDebut": "2026-12-13",
+      "dateFin": "2026-12-13",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 47.6572143,
+      "lon": 0.1551409,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95554"
     },
     {
       "id": "95329",

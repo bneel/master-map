@@ -1,64 +1,8 @@
 {
-  "generatedAt": "2026-12-10T06:41:40.424Z",
+  "generatedAt": "2026-12-11T04:13:34.543Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
-    {
-      "id": "habituelle-V_CHAMONIX_MONT_BLANC_D-2026-12",
-      "type": "ville",
-      "nom": "Masters de Chamonix",
-      "ville": "CHAMONIX-MONT-BLANC",
-      "lat": 45.9246705,
-      "lon": 6.8727506,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "12",
-      "monthLabel": "décembre",
-      "moment": "début",
-      "expectedDate": "2026-12-10",
-      "dispersionDays": 3,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025"
-      ],
-      "consecutiveStreak": 2,
-      "seasonsLabel": "2026, 2025",
-      "recentCities": [
-        "CHAMONIX-MONT-BLANC"
-      ]
-    },
-    {
-      "id": "habituelle-T_D_championnat_departementaux_hiver-2026-12",
-      "type": "tournant",
-      "nom": "Championnats Départementaux Masters Hiver",
-      "ville": null,
-      "lat": 47.557928733333334,
-      "lon": 0.4977145,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "12",
-      "monthLabel": "décembre",
-      "moment": "mi",
-      "expectedDate": "2026-12-13",
-      "dispersionDays": 21,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025",
-        "2023-2024",
-        "2021-2022"
-      ],
-      "consecutiveStreak": 3,
-      "seasonsLabel": "2026, 2025, 2024, 2022",
-      "recentCities": [
-        "LE LUDE",
-        "MONTRICHARD",
-        "VIERZON"
-      ]
-    },
     {
       "id": "habituelle-V_PAIMPOL_D-2026-12",
       "type": "ville",
