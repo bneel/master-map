@@ -1,34 +1,8 @@
 {
-  "generatedAt": "2026-12-13T06:48:38.196Z",
+  "generatedAt": "2026-12-14T02:22:15.332Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
-    {
-      "id": "habituelle-V_PAIMPOL_D-2026-12",
-      "type": "ville",
-      "nom": "Plot 1 Maîtres",
-      "ville": "PAIMPOL",
-      "lat": 48.7794818,
-      "lon": -3.0484022,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "12",
-      "monthLabel": "décembre",
-      "moment": "mi",
-      "expectedDate": "2026-12-13",
-      "dispersionDays": 1,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025"
-      ],
-      "consecutiveStreak": 2,
-      "seasonsLabel": "2026, 2025",
-      "recentCities": [
-        "PAIMPOL"
-      ]
-    },
     {
       "id": "habituelle-V_ANGERS_D-2026-12",
       "type": "ville",
