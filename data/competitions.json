@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:58:50.698Z",
+  "generatedAt": "2026-12-15T08:22:11.666Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8550,7 +8550,7 @@
     },
     {
       "id": "94671",
-      "nom": "Plot 1 Maître",
+      "nom": "Plot 1 Maîtres",
       "ville": "LAMBALLE",
       "dateDebut": "2026-12-12",
       "dateFin": "2026-12-12",
@@ -8578,7 +8578,7 @@
     },
     {
       "id": "94985",
-      "nom": "Soirée Masters 56 Open",
+      "nom": "Soirée Masters 56 - Open",
       "ville": "LORIENT",
       "dateDebut": "2026-12-12",
       "dateFin": "2026-12-12",
@@ -8592,7 +8592,7 @@
     },
     {
       "id": "94993",
-      "nom": "Soirée \"MASTERS 56 catégorie C0\" open",
+      "nom": "Soirée Masters 56 - C0 - Open",
       "ville": "LORIENT",
       "dateDebut": "2026-12-12",
       "dateFin": "2026-12-12",
@@ -8606,7 +8606,7 @@
     },
     {
       "id": "95628",
-      "nom": "maitres marches de Bretagne ( catégorie 0)  (20 à 24 ANS )",
+      "nom": "Marches de Bretagne Maîtres C0 (20 à 24 ans)",
       "ville": "VITRE",
       "dateDebut": "2026-12-12",
       "dateFin": "2026-12-12",
@@ -8620,7 +8620,7 @@
     },
     {
       "id": "94977",
-      "nom": "championnats de Martinique Maîtres",
+      "nom": "Championnats de Martinique Maîtres",
       "ville": "SCHOELCHER",
       "dateDebut": "2026-12-13",
       "dateFin": "2026-12-13",
@@ -8690,7 +8690,7 @@
     },
     {
       "id": "95554",
-      "nom": "CHAMPIONNATS DEPARTEMENTAUX MASTERS HIVER",
+      "nom": "Championnats Départementaux Masters Hiver",
       "ville": "LE LUDE",
       "dateDebut": "2026-12-13",
       "dateFin": "2026-12-13",
@@ -8785,6 +8785,20 @@
       "lat": 45.4748298,
       "lon": 4.5098046,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95026"
+    },
+    {
+      "id": "95671",
+      "nom": "Championnat du Nord Open des Maîtres",
+      "ville": "ARMENTIÈRES",
+      "dateDebut": "2027-01-17",
+      "dateFin": "2027-01-17",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 50.6867281,
+      "lon": 2.882169,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95671"
     },
     {
       "id": "94498",

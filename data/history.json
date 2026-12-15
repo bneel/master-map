@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-14T06:58:25.733Z",
+  "generatedAt": "2026-12-15T08:21:48.499Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-15T08:21:48.499Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 6
+      }
+    },
     {
       "scrapedAt": "2026-12-14T06:58:25.733Z",
       "counts": {
@@ -448,25 +456,112 @@
         "removed": 0,
         "updated": 0
       }
-    },
-    {
-      "scrapedAt": "2026-11-14T21:15:29.223Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
-    },
-    {
-      "scrapedAt": "2026-11-14T16:52:33.015Z",
-      "counts": {
-        "added": 4,
-        "removed": 0,
-        "updated": 0
-      }
     }
   ],
   "runs": [
+    {
+      "scrapedAt": "2026-12-15T08:21:48.499Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 6
+      },
+      "added": [
+        {
+          "id": "95671",
+          "nom": "Championnat du Nord Open des Maîtres",
+          "ville": "ARMENTIÈRES",
+          "dateDebut": "2027-01-17",
+          "dateFin": "2027-01-17",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95671"
+        }
+      ],
+      "removed": [],
+      "updated": [
+        {
+          "id": "94671",
+          "nom": "Plot 1 Maîtres",
+          "ville": "LAMBALLE",
+          "dateDebut": "2026-12-12",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "Plot 1 Maître",
+              "to": "Plot 1 Maîtres"
+            }
+          ]
+        },
+        {
+          "id": "94985",
+          "nom": "Soirée Masters 56 - Open",
+          "ville": "LORIENT",
+          "dateDebut": "2026-12-12",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "Soirée Masters 56 Open",
+              "to": "Soirée Masters 56 - Open"
+            }
+          ]
+        },
+        {
+          "id": "94993",
+          "nom": "Soirée Masters 56 - C0 - Open",
+          "ville": "LORIENT",
+          "dateDebut": "2026-12-12",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "Soirée \"MASTERS 56 catégorie C0\" open",
+              "to": "Soirée Masters 56 - C0 - Open"
+            }
+          ]
+        },
+        {
+          "id": "95628",
+          "nom": "Marches de Bretagne Maîtres C0 (20 à 24 ans)",
+          "ville": "VITRE",
+          "dateDebut": "2026-12-12",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "maitres marches de Bretagne ( catégorie 0)  (20 à 24 ANS )",
+              "to": "Marches de Bretagne Maîtres C0 (20 à 24 ans)"
+            }
+          ]
+        },
+        {
+          "id": "94977",
+          "nom": "Championnats de Martinique Maîtres",
+          "ville": "SCHOELCHER",
+          "dateDebut": "2026-12-13",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "championnats de Martinique Maîtres",
+              "to": "Championnats de Martinique Maîtres"
+            }
+          ]
+        },
+        {
+          "id": "95554",
+          "nom": "Championnats Départementaux Masters Hiver",
+          "ville": "LE LUDE",
+          "dateDebut": "2026-12-13",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "CHAMPIONNATS DEPARTEMENTAUX MASTERS HIVER",
+              "to": "Championnats Départementaux Masters Hiver"
+            }
+          ]
+        }
+      ]
+    },
     {
       "scrapedAt": "2026-12-11T04:13:11.948Z",
       "counts": {
@@ -3913,30 +4008,6 @@
           "championnatFrance": false,
           "bassin": 25,
           "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94557"
-        }
-      ],
-      "removed": [],
-      "updated": []
-    },
-    {
-      "scrapedAt": "2026-09-15T20:05:42.122Z",
-      "counts": {
-        "added": 1,
-        "removed": 0,
-        "updated": 0
-      },
-      "added": [
-        {
-          "id": "94509",
-          "nom": "MEETING MAITRES DU MANS",
-          "ville": "LE MANS",
-          "dateDebut": "2026-09-26",
-          "dateFin": "2026-09-26",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94509"
         }
       ],
       "removed": [],
