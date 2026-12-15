@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-15T08:21:48.499Z",
+  "generatedAt": "2026-12-15T13:14:05.830Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-15T13:14:05.830Z",
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "updated": 2
+      }
+    },
     {
       "scrapedAt": "2026-12-15T08:21:48.499Z",
       "counts": {
@@ -459,6 +467,44 @@
     }
   ],
   "runs": [
+    {
+      "scrapedAt": "2026-12-15T13:14:05.830Z",
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "updated": 2
+      },
+      "added": [],
+      "removed": [],
+      "updated": [
+        {
+          "id": "95394",
+          "nom": "Masters Océane",
+          "ville": "LE HAVRE",
+          "dateDebut": "2026-12-13",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "Masters Oceane",
+              "to": "Masters Océane"
+            }
+          ]
+        },
+        {
+          "id": "94940",
+          "nom": "Meeting Maîtres 2",
+          "ville": "MONTAUBAN",
+          "dateDebut": "2026-12-13",
+          "changes": [
+            {
+              "field": "nom",
+              "from": "Meeting maîtres 2",
+              "to": "Meeting Maîtres 2"
+            }
+          ]
+        }
+      ]
+    },
     {
       "scrapedAt": "2026-12-15T08:21:48.499Z",
       "counts": {
