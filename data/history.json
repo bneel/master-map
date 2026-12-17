@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-16T23:22:32.411Z",
+  "generatedAt": "2026-12-17T17:07:13.770Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-17T17:07:13.770Z",
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-12-16T23:22:32.411Z",
       "counts": {
@@ -461,14 +469,6 @@
       "scrapedAt": "2026-11-17T19:39:37.609Z",
       "counts": {
         "added": 2,
-        "removed": 0,
-        "updated": 0
-      }
-    },
-    {
-      "scrapedAt": "2026-11-17T00:42:01.963Z",
-      "counts": {
-        "added": 0,
         "removed": 0,
         "updated": 0
       }
@@ -4038,30 +4038,6 @@
           "championnatFrance": false,
           "bassin": 25,
           "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94589"
-        }
-      ],
-      "removed": [],
-      "updated": []
-    },
-    {
-      "scrapedAt": "2026-09-18T14:49:08.453Z",
-      "counts": {
-        "added": 1,
-        "removed": 0,
-        "updated": 0
-      },
-      "added": [
-        {
-          "id": "94557",
-          "nom": "Championnat Départemental Maîtres #3-2026",
-          "ville": "TOULOUSE",
-          "dateDebut": "2026-10-18",
-          "dateFin": "2026-10-18",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94557"
         }
       ],
       "removed": [],
