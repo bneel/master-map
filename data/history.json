@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-20T20:30:29.859Z",
+  "generatedAt": "2026-12-21T20:05:41.146Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-21T20:05:41.146Z",
+      "counts": {
+        "added": 1,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-12-20T20:30:29.859Z",
       "counts": {
@@ -456,25 +464,33 @@
         "removed": 0,
         "updated": 0
       }
-    },
+    }
+  ],
+  "runs": [
     {
-      "scrapedAt": "2026-11-21T17:54:13.753Z",
+      "scrapedAt": "2026-12-21T20:05:41.146Z",
       "counts": {
         "added": 1,
         "removed": 0,
         "updated": 0
-      }
+      },
+      "added": [
+        {
+          "id": "95726",
+          "nom": "29ème Rencontre Caladoise des Maîtres",
+          "ville": "VILLEFRANCHE-SUR-SAÔNE",
+          "dateDebut": "2027-01-17",
+          "dateFin": "2027-01-17",
+          "niveau": "D",
+          "niveauLibelle": "Départemental",
+          "championnatFrance": false,
+          "bassin": 25,
+          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95726"
+        }
+      ],
+      "removed": [],
+      "updated": []
     },
-    {
-      "scrapedAt": "2026-11-20T23:00:29.637Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
-    }
-  ],
-  "runs": [
     {
       "scrapedAt": "2026-12-15T13:14:05.830Z",
       "counts": {
@@ -3825,150 +3841,6 @@
           "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94441"
         }
       ],
-      "updated": []
-    },
-    {
-      "scrapedAt": "2026-09-22T20:04:45.979Z",
-      "counts": {
-        "added": 1,
-        "removed": 0,
-        "updated": 0
-      },
-      "added": [
-        {
-          "id": "94644",
-          "nom": "Départementaux d'Automne des Maîtres Open",
-          "ville": "LAVAL",
-          "dateDebut": "2026-11-15",
-          "dateFin": "2026-11-15",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94644"
-        }
-      ],
-      "removed": [],
-      "updated": []
-    },
-    {
-      "scrapedAt": "2026-09-22T15:26:48.817Z",
-      "counts": {
-        "added": 1,
-        "removed": 0,
-        "updated": 0
-      },
-      "added": [
-        {
-          "id": "94612",
-          "nom": "Soirée des Maîtres",
-          "ville": "TAVERNY",
-          "dateDebut": "2026-10-10",
-          "dateFin": "2026-10-10",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94612"
-        }
-      ],
-      "removed": [],
-      "updated": []
-    },
-    {
-      "scrapedAt": "2026-09-21T20:55:51.174Z",
-      "counts": {
-        "added": 7,
-        "removed": 0,
-        "updated": 0
-      },
-      "added": [
-        {
-          "id": "94439",
-          "nom": "Critérium de rentrée des Maîtres",
-          "ville": "ARMENTIÈRES",
-          "dateDebut": "2026-10-04",
-          "dateFin": "2026-10-04",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94439"
-        },
-        {
-          "id": "94437",
-          "nom": "Critérium de rentrée des Maîtres",
-          "ville": "GRAVELINES",
-          "dateDebut": "2026-10-04",
-          "dateFin": "2026-10-04",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94437"
-        },
-        {
-          "id": "94441",
-          "nom": "Critérium de rentrée des Maîtres",
-          "ville": "MARCQ-EN-BAROEUL",
-          "dateDebut": "2026-10-04",
-          "dateFin": "2026-10-04",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94441"
-        },
-        {
-          "id": "94443",
-          "nom": "Critérium de rentrée des Maîtres",
-          "ville": "ROUBAIX",
-          "dateDebut": "2026-10-04",
-          "dateFin": "2026-10-04",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94443"
-        },
-        {
-          "id": "94445",
-          "nom": "Critérium de rentrée des Maîtres",
-          "ville": "SAINT-SAULVE",
-          "dateDebut": "2026-10-04",
-          "dateFin": "2026-10-04",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94445"
-        },
-        {
-          "id": "94432",
-          "nom": "Critérium de rentrée des Maîtres",
-          "ville": "SOMAIN",
-          "dateDebut": "2026-10-04",
-          "dateFin": "2026-10-04",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94432"
-        },
-        {
-          "id": "94633",
-          "nom": "Meeting des Maîtres - Megève Natation",
-          "ville": "MEGÈVE",
-          "dateDebut": "2026-11-14",
-          "dateFin": "2026-11-14",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94633"
-        }
-      ],
-      "removed": [],
       "updated": []
     }
   ]

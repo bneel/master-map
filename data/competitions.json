@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:30:52.493Z",
+  "generatedAt": "2026-12-21T20:06:04.584Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8799,6 +8799,20 @@
       "lat": 50.6867281,
       "lon": 2.882169,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95671"
+    },
+    {
+      "id": "95726",
+      "nom": "29ème Rencontre Caladoise des Maîtres",
+      "ville": "VILLEFRANCHE-SUR-SAÔNE",
+      "dateDebut": "2027-01-17",
+      "dateFin": "2027-01-17",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 45.9864749,
+      "lon": 4.726611,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95726"
     },
     {
       "id": "94498",
