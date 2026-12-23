@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:51:49.177Z",
+  "generatedAt": "2026-12-23T17:46:40.477Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
@@ -354,32 +354,6 @@
         "PESSAC",
         "RENNES",
         "BORDEAUX"
-      ]
-    },
-    {
-      "id": "habituelle-T_N_championnat_idf_ligue_relai-2027-01",
-      "type": "tournant",
-      "nom": "Ves Championnats de France des relais Maîtres - Ligue IDF",
-      "ville": "LAPINLAND",
-      "lat": 43.836699,
-      "lon": 4.360054,
-      "niveau": "N",
-      "niveauLibelle": "National",
-      "championnatFrance": true,
-      "bassin": 25,
-      "month": "01",
-      "monthLabel": "janvier",
-      "moment": "fin",
-      "expectedDate": "2027-01-28",
-      "dispersionDays": 3,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025"
-      ],
-      "consecutiveStreak": 2,
-      "seasonsLabel": "2026, 2025",
-      "recentCities": [
-        "NANTERRE"
       ]
     },
     {

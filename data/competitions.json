@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:51:49.114Z",
+  "generatedAt": "2026-12-23T17:46:40.424Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8871,6 +8871,20 @@
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94498"
     },
     {
+      "id": "95553",
+      "nom": "Championnat Régional des Maitres",
+      "ville": "SAINT-QUENTIN",
+      "dateDebut": "2027-01-24",
+      "dateFin": "2027-01-24",
+      "niveau": "R",
+      "niveauLibelle": "Régional",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 49.8465253,
+      "lon": 3.2876843,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95553"
+    },
+    {
       "id": "95347",
       "nom": "Championnats de Bretagne des Maitres",
       "ville": "VITRE",
@@ -8911,6 +8925,20 @@
       "lat": 43.6096587,
       "lon": 1.4980089,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95229"
+    },
+    {
+      "id": "95597",
+      "nom": "VIes Championnats de France des relais Maîtres - Ligue IDF",
+      "ville": "NANTERRE",
+      "dateDebut": "2027-01-30",
+      "dateFin": "2027-01-30",
+      "niveau": "N",
+      "niveauLibelle": "National",
+      "championnatFrance": true,
+      "bassin": 25,
+      "lat": 48.8924273,
+      "lon": 2.2071267,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95597"
     },
     {
       "id": "94505",
