@@ -1,63 +1,8 @@
 {
-  "generatedAt": "2026-12-26T20:43:28.163Z",
+  "generatedAt": "2026-12-27T17:17:45.800Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
-    {
-      "id": "habituelle-V_ANGERS_D-2026-12",
-      "type": "ville",
-      "nom": "8e Meeting de l'Anjou - Maitres",
-      "ville": "ANGERS",
-      "lat": 47.4739884,
-      "lon": -0.5515588,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "12",
-      "monthLabel": "décembre",
-      "moment": "fin",
-      "expectedDate": "2026-12-26",
-      "dispersionDays": 28,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025",
-        "2023-2024",
-        "2021-2022"
-      ],
-      "consecutiveStreak": 3,
-      "seasonsLabel": "2026, 2025, 2024, 2022",
-      "recentCities": [
-        "ANGERS"
-      ]
-    },
-    {
-      "id": "habituelle-V_BAYONNE_D-2026-12",
-      "type": "ville",
-      "nom": "Soir de Noël Masters",
-      "ville": "BAYONNE",
-      "lat": 43.4945144,
-      "lon": -1.4736657,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "12",
-      "monthLabel": "décembre",
-      "moment": "fin",
-      "expectedDate": "2026-12-26",
-      "dispersionDays": 2,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025",
-        "2023-2024"
-      ],
-      "consecutiveStreak": 3,
-      "seasonsLabel": "2026, 2025, 2024",
-      "recentCities": [
-        "BAYONNE"
-      ]
-    },
     {
       "id": "habituelle-T_D_allier_championnat-2027-01",
       "type": "tournant",

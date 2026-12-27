@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-26T20:43:05.369Z",
+  "generatedAt": "2026-12-27T17:17:22.206Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2026-12-27T17:17:22.206Z",
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2026-12-26T20:43:05.369Z",
       "counts": {
@@ -459,14 +467,6 @@
     },
     {
       "scrapedAt": "2026-11-27T19:49:39.643Z",
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "updated": 0
-      }
-    },
-    {
-      "scrapedAt": "2026-11-27T00:58:12.533Z",
       "counts": {
         "added": 0,
         "removed": 0,
