@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:19:48.802Z",
+  "generatedAt": "2026-12-28T21:24:16.259Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
@@ -325,32 +325,6 @@
       "seasonsLabel": "2026, 2025",
       "recentCities": [
         "TOULOUSE"
-      ]
-    },
-    {
-      "id": "habituelle-V_LES_ULIS_D-2027-02",
-      "type": "ville",
-      "nom": "Meeting \"open\" d'hiver des Maîtres de l'Essonne",
-      "ville": "LES ULIS",
-      "lat": 48.681708,
-      "lon": 2.1701573,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "02",
-      "monthLabel": "février",
-      "moment": "début",
-      "expectedDate": "2027-02-04",
-      "dispersionDays": 17,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025"
-      ],
-      "consecutiveStreak": 2,
-      "seasonsLabel": "2026, 2025",
-      "recentCities": [
-        "LES ULIS"
       ]
     },
     {

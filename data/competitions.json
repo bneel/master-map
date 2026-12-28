@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:19:48.766Z",
+  "generatedAt": "2026-12-28T21:24:16.194Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8787,6 +8787,20 @@
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95633"
     },
     {
+      "id": "95811",
+      "nom": "COUPE 28 des maitres de 2027",
+      "ville": "CHÂTEAUDUN",
+      "dateDebut": "2027-01-10",
+      "dateFin": "2027-01-10",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 48.0702298,
+      "lon": 1.3284948,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95811"
+    },
+    {
       "id": "95026",
       "nom": "Championnats Hiver Masters Loire",
       "ville": "SAINT-CHAMOND",
@@ -8815,6 +8829,20 @@
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95671"
     },
     {
+      "id": "95731",
+      "nom": "Meeting Maîtres d'Epernay",
+      "ville": "ÉPERNAY",
+      "dateDebut": "2027-01-17",
+      "dateFin": "2027-01-17",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 49.042561,
+      "lon": 3.9528655,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95731"
+    },
+    {
       "id": "95737",
       "nom": "Meeting Maitres d'Epernay   C 0",
       "ville": "ÉPERNAY",
@@ -8829,18 +8857,18 @@
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95737"
     },
     {
-      "id": "95731",
-      "nom": "Meeting Maîtres d'Epernay",
-      "ville": "ÉPERNAY",
+      "id": "95809",
+      "nom": "Meeting \"open\" d'hiver des Maîtres de l'Essonne",
+      "ville": "LES ULIS",
       "dateDebut": "2027-01-17",
       "dateFin": "2027-01-17",
       "niveau": "D",
       "niveauLibelle": "Départemental",
       "championnatFrance": false,
       "bassin": 25,
-      "lat": 49.042561,
-      "lon": 3.9528655,
-      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95731"
+      "lat": 48.681708,
+      "lon": 2.1701573,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95809"
     },
     {
       "id": "95726",
