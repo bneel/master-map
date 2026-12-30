@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:39:08.695Z",
+  "generatedAt": "2026-12-30T18:19:21.772Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
@@ -1540,34 +1540,6 @@
         "SAINT-MICHEL-SUR-ORGE",
         "VIRY-CHATILLON",
         "MONTGERON"
-      ]
-    },
-    {
-      "id": "habituelle-V_DIJON_N-2027-05",
-      "type": "ville",
-      "nom": "12e Meeting National Maîtres de Dijon Métropole",
-      "ville": "DIJON",
-      "lat": 47.3215806,
-      "lon": 5.0414701,
-      "niveau": "N",
-      "niveauLibelle": "National",
-      "championnatFrance": false,
-      "bassin": 50,
-      "month": "05",
-      "monthLabel": "mai",
-      "moment": "mi",
-      "expectedDate": "2027-05-15",
-      "dispersionDays": 7,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025",
-        "2023-2024",
-        "2021-2022"
-      ],
-      "consecutiveStreak": 3,
-      "seasonsLabel": "2026, 2025, 2024, 2022",
-      "recentCities": [
-        "DIJON"
       ]
     },
     {

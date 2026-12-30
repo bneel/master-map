@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:39:08.633Z",
+  "generatedAt": "2026-12-30T18:19:21.736Z",
   "seasons": [
     {
       "id": "2024-2025",
@@ -8829,20 +8829,6 @@
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95671"
     },
     {
-      "id": "95731",
-      "nom": "Meeting Maîtres d'Epernay",
-      "ville": "ÉPERNAY",
-      "dateDebut": "2027-01-17",
-      "dateFin": "2027-01-17",
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "lat": 49.042561,
-      "lon": 3.9528655,
-      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95731"
-    },
-    {
       "id": "95737",
       "nom": "Meeting Maitres d'Epernay   C 0",
       "ville": "ÉPERNAY",
@@ -8855,6 +8841,20 @@
       "lat": 49.042561,
       "lon": 3.9528655,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95737"
+    },
+    {
+      "id": "95731",
+      "nom": "Meeting Maîtres d'Epernay",
+      "ville": "ÉPERNAY",
+      "dateDebut": "2027-01-17",
+      "dateFin": "2027-01-17",
+      "niveau": "D",
+      "niveauLibelle": "Départemental",
+      "championnatFrance": false,
+      "bassin": 25,
+      "lat": 49.042561,
+      "lon": 3.9528655,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95731"
     },
     {
       "id": "95809",
@@ -9037,6 +9037,20 @@
       "lat": 46.0603171,
       "lon": 6.5804218,
       "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95455"
+    },
+    {
+      "id": "95702",
+      "nom": "13e Meeting National Maîtres de Dijon Métropole",
+      "ville": "DIJON",
+      "dateDebut": "2027-05-15",
+      "dateFin": "2027-05-15",
+      "niveau": "N",
+      "niveauLibelle": "National",
+      "championnatFrance": false,
+      "bassin": 50,
+      "lat": 47.3215806,
+      "lon": 5.0414701,
+      "url": "https://www.liveffn.com/cgi-bin/index.php?competition=95702"
     },
     {
       "id": "95028",

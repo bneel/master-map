@@ -1,0 +1,2438 @@
+{
+  "savedAt": "2026-12-30T18:18:59.451Z",
+  "year": 2026,
+  "month": 11,
+  "count": 405,
+  "raw": [
+    {
+      "competitionId": "94838",
+      "niveau": "R",
+      "libelle": "Interclubs Ligue BFC U15 - NEVERS",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "95004",
+      "niveau": "D",
+      "libelle": "Circuit Départemental 33 - BORDEAUX",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "94947",
+      "niveau": "D",
+      "libelle": "1ère Animation Hérault Avenirs par Equipe - CLERMONT-L'HÉRAULT",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "94697",
+      "niveau": "D",
+      "libelle": "Championnat d'Allier de Demi-Fond - GANNAT",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "94594",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Demi-fond Drôme/Ardèche - MONTELIMAR",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "95023",
+      "niveau": "D",
+      "libelle": "7e Journée Qualificative - Pyrénées-Atlantiques - PAU",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "94996",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC 54 - PONT-A-MOUSSON",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "94997",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs TC - PONT-A-MOUSSON",
+      "dateIso": "2026-11-01"
+    },
+    {
+      "competitionId": "95021",
+      "niveau": "D",
+      "libelle": "Inter-clubs d'Hiver du PC Valenciennes - VALENCIENNES",
+      "dateIso": "2026-11-06"
+    },
+    {
+      "competitionId": "94926",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Somme - Plot 3 - ARRAS",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94826",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule M - ASNIÈRES-SUR-SEINE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94927",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Somme - Plot 2 - BÉTHUNE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94822",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule J - BRUNOY",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94365",
+      "niveau": "R",
+      "libelle": "Championnats de Normandie Interclubs TC - CAEN",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94831",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule Q - CERGY-PONTOISE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94819",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule G - CHEVREUSE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94827",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule N - CLAMART",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94820",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule H - CONFLANS-SAINTE-HONORINE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94971",
+      "niveau": "R",
+      "libelle": "Interclubs TC Martinique - LE LAMENTIN",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94828",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule O - MARVILLE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94823",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule K - MASSY",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94930",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs - Poule R1 - MASSY",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94475",
+      "niveau": "R",
+      "libelle": "Championnats Interclubs Toutes Catégories - MONTAUBAN",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94854",
+      "niveau": "R",
+      "libelle": "Meeting Ligue Demi-fond - NICE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "92492",
+      "niveau": "R",
+      "libelle": "Championnats Nationaux Interclubs - NOUMÉA",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94755",
+      "niveau": "R",
+      "libelle": "Championnats Nationaux Interclubs - OBERNAI",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94812",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule A - PARIS",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94813",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule B - PARIS",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94934",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule S - TAVERNY",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94982",
+      "niveau": "R",
+      "libelle": "Finale Interclubs TC - Ligue AuRA - VILLEFRANCHE-SUR-SAÔNE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94825",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule L - VIRY-CHATILLON",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94830",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule P - VITRY-SUR-SEINE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94810",
+      "niveau": "D",
+      "libelle": "Poule Départementale Interclubs TC - AUXERRE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "95208",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants - Interclubs TC Départementaux - AUXERRE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94956",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs - Chevreuse - CHEVREUSE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94958",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs - Conflans - CONFLANS-SAINTE-HONORINE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94651",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories - District 21/39 - DIJON",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94636",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs TC - FLEURY-LES-AUBRAIS",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "95011",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs TC - LA FLÈCHE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "95012",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants IC Départementaux TC - LA FLÈCHE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "95009",
+      "niveau": "D",
+      "libelle": "Interclubs TC - Poule B - LIBOURNE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "95042",
+      "niveau": "D",
+      "libelle": "Trophée du 4 Nageur - MONTBONNOT-EN-ISERE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "95043",
+      "niveau": "D",
+      "libelle": "Trophée du 4 nageur - Relais - MONTBONNOT-EN-ISERE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94523",
+      "niveau": "D",
+      "libelle": "Interclubs Avenirs - REIMS",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94861",
+      "niveau": "D",
+      "libelle": "Championnats Interclubs TC - ROMORANTIN-LANTHENAY",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94944",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux TC  - VARENNES-VAUZELLES",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "95006",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs TC -  Poule P - VITRY-SUR-SEINE",
+      "dateIso": "2026-11-07"
+    },
+    {
+      "competitionId": "94654",
+      "niveau": "R",
+      "libelle": "Championnats Interclubs TC - Ligue BFC - AUXERRE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94491",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Poule Régionale - LENS",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94817",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule F - PROVINS",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94770",
+      "niveau": "R",
+      "libelle": "Championnats Regionaux Interclubs TC - RENNES",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94413",
+      "niveau": "R",
+      "libelle": "Championnat Régional Interclubs TC 2026 - SAINT-PAUL",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94495",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs Toutes Catégories - VENDÔME",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94821",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule I - VERSAILLES",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95037",
+      "niveau": "D",
+      "libelle": "Web Confront@tion - Championnats de Corse-du-Sud Automne - AJACCIO",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94900",
+      "niveau": "D",
+      "libelle": "Interclubs TC Gard - ALES",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94616",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - ANGERS",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95188",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants IC TC - ANGERS",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94114",
+      "niveau": "D",
+      "libelle": "Interclubs Haute-Savoie TC  - ANNEMASSE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94115",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants & Équipes Mixtes IC TC - Haute-Savoie - ANNEMASSE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95071",
+      "niveau": "D",
+      "libelle": "Interclubs Interdépartementaux TC - BESANÇON",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95080",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs Départementaux - BESANÇON",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94998",
+      "niveau": "D",
+      "libelle": "Interclubs TC - 2026/2027 - BOURG-EN-BRESSE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94837",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs TC - Calvados/Orne - CAEN",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94480",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories - Pyrénées-Orientales - CANET-EN-ROUSSILLON",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94970",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories - Poule Départementale 71 - CHALON-SUR-SAÔNE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94580",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux TC - CHÂTEAU-GONTIER",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94581",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants des Interclubs Départementaux TC - CHÂTEAU-GONTIER",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95024",
+      "niveau": "D",
+      "libelle": "Championnats Interclubs TC Open - CLERMONT-FERRAND",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94733",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - COLOMIERS",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95091",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux TC  - GIVET",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95070",
+      "niveau": "D",
+      "libelle": "Interclubs Avenirs - LA CIOTAT",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94857",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - LA ROCHE-SUR-YON",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95033",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux Haute-Loire - LE PUY-EN-VELAY",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95010",
+      "niveau": "D",
+      "libelle": "Interclubs TC - Poule A - LIBOURNE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94786",
+      "niveau": "D",
+      "libelle": "Interclubs Interdépartementaux 65/32 - LOURDES",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95187",
+      "niveau": "D",
+      "libelle": "Interclub TC 65-32 Courses des remplaçants - LOURDES",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94624",
+      "niveau": "D",
+      "libelle": "Championnats Interclubs TC - MAZAMET",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94270",
+      "niveau": "D",
+      "libelle": "Meeting N°1 des Alpes-Maritimes - U11 à U13 - MONACO",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94272",
+      "niveau": "D",
+      "libelle": "Meeting N°1 des Alpes-Maritimes - U9 à U10 - MONACO",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94921",
+      "niveau": "D",
+      "libelle": "Championnats Interclubs TC - MONTAUBAN",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94596",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs TC - Drôme/Ardèche - MONTELIMAR",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94949",
+      "niveau": "D",
+      "libelle": "Interclubs TC Hérault - MONTPELLIER",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94839",
+      "niveau": "D",
+      "libelle": "Interclubs TC - Nantes Jules Verne - NANTES",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95093",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs TC - NANTES",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94840",
+      "niveau": "D",
+      "libelle": "Interclubs TC  - NORT-SUR-ERDRE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95094",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs TC - NORT-SUR-ERDRE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94691",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories CEA - Poule B - OBERNAI",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94702",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs Toutes Catégories CEA - OBERNAI",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95019",
+      "niveau": "D",
+      "libelle": "Interclubs TC - Loire - ROANNE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95020",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs - ROANNE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94465",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories 19/23/24/87 - SAINT-LÉONARD-DE-NOBLAT",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94866",
+      "niveau": "D",
+      "libelle": "Championnats Interclubs - SAINT-YRIEIX-SUR-CHARENTE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95063",
+      "niveau": "D",
+      "libelle": "Finale Départementale Interclubs TC - VAL-DE-REUIL",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95169",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants des Championnats Interclubs - VAL-DE-REUIL",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94883",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - VILLEFRANCHE-DE-ROUERGUE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "94680",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - VILLEFRANCHE-SUR-SAÔNE",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95048",
+      "niveau": "D",
+      "libelle": "Championnats Interclubs TC 76 - YVETOT",
+      "dateIso": "2026-11-08"
+    },
+    {
+      "competitionId": "95041",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Oise - BEAUVAIS",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94984",
+      "niveau": "R",
+      "libelle": "Interclubs Toutes Catégories - Trophée Jacques Chardonneau - CHOLET",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95114",
+      "niveau": "R",
+      "libelle": "Course des Remplaçants IC TC - CHOLET",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94814",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule C - COULOMMIERS",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94815",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule D - LAGNY-SUR-MARNE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95109",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Maritime - Plot 2 - LUMBRES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94816",
+      "niveau": "R",
+      "libelle": "Championnats Régionaux Interclubs TC - Poule E - MELUN",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "92985",
+      "niveau": "R",
+      "libelle": "Interclubs Toutes Catégories 2026 - PIRAE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95235",
+      "niveau": "R",
+      "libelle": "Course des Remplaçants 2026 - PIRAE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94925",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Centre-Nord - Plot 3 - ROUBAIX",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95036",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Nord-Est - Plot 1 - SAINT-AMAND-LES-EAUX",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95013",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Maritime - Plot 1 - SAINT-POL-SUR-MER",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95035",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Nord-Est - Plot 2 - SAINT-QUENTIN",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94924",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Centre-Nord - Plot 1 - SECLIN",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94922",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Centre-Nord - Plot 2 - VILLENEUVE-D'ASCQ",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94928",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Somme - Plot 4 - VITRY-EN-ARTOIS",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95175",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories - Pyrénées-Atlantiques - BAYONNE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95176",
+      "niveau": "D",
+      "libelle": "Interclubs TC 64 - Équipes Mixtes & Remplaçants - BAYONNE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95008",
+      "niveau": "D",
+      "libelle": "Meeting Gironde des Maîtres - BORDEAUX",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94481",
+      "niveau": "D",
+      "libelle": "Meeting Spécial Demi-fond - CANET-EN-ROUSSILLON",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "93258",
+      "niveau": "D",
+      "libelle": "Interclubs TC - CHAMBÉRY",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95259",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants  - CHAMBÉRY",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94939",
+      "niveau": "D",
+      "libelle": "Interclubs 2026 du 28 - CHARTRES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94955",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - COUTANCES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94319",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs TC - FOUGÈRES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94351",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants du 11 Novembre - FOUGÈRES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95044",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - Poule Meylan - LA MURE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94665",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs TC - LANNION",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95049",
+      "niveau": "D",
+      "libelle": "U11 et - Plot 5 - Secteurs Ouest - LE HAVRE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95051",
+      "niveau": "D",
+      "libelle": "U11 et - Plot 5 - Secteur Est - LE HAVRE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94869",
+      "niveau": "D",
+      "libelle": "Interclubs 56 TC 2026 - District 2 - LORIENT",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94988",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants IC TC 56 2026 - District 2 - LORIENT",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95096",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux TC - NIORT",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95218",
+      "niveau": "D",
+      "libelle": "Intersport Swim Tour Joqua 7 - PÉRIGUEUX",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94748",
+      "niveau": "D",
+      "libelle": "Interclubs 56 TC 2026 - District 1 - PLOËRMEL",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94987",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants IC TC 56 2026 - District 1 - PLOËRMEL",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94572",
+      "niveau": "D",
+      "libelle": "Interclubs TC - POITIERS",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94887",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs TC - POITIERS",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95099",
+      "niveau": "D",
+      "libelle": "Interclubs du Finistère TC - QUIMPER",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95045",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs TC - Poule de St-Egrève - SAINT-EGREVE",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94605",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories - Charente-Maritime - SAINT-JEAN-D'ANGÉLY",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94710",
+      "niveau": "D",
+      "libelle": "Meeting Masters LLSB - SCHILTIGHEIM",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94775",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux Open TC 25m - THAON-LES-VOSGES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94942",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Interclubs - TOURS",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94964",
+      "niveau": "D",
+      "libelle": "Interclubs Interdépartementaux Aube/Haute-Marne - TROYES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "94965",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs - TROYES",
+      "dateIso": "2026-11-11"
+    },
+    {
+      "competitionId": "95083",
+      "niveau": "R",
+      "libelle": "Interclubs Toutes Catégories - Région Sud - Poule B - Est - DRAGUIGNAN",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95084",
+      "niveau": "R",
+      "libelle": "Interclubs Toutes Catégories - Région Sud - Poule B - Ouest - ISTRES",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94870",
+      "niveau": "D",
+      "libelle": "Championnats 56 Automne 2026 (Web Confront@tion)  - AURAY",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94561",
+      "niveau": "D",
+      "libelle": "Championnat 77 Benjamins d'Automne - U13 - BAILLY-ROMAINVILLIERS",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94704",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Benjamins U13 - BELLERIVE-SUR-ALLIER",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94707",
+      "niveau": "D",
+      "libelle": "10e Meeting de Rentrée - BELLERIVE-SUR-ALLIER",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95115",
+      "niveau": "D",
+      "libelle": "Championnat Départemental - BOULOGNE-BILLANCOURT",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95252",
+      "niveau": "D",
+      "libelle": "Championnat Départemental - BOULOGNE-BILLANCOURT",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95062",
+      "niveau": "D",
+      "libelle": "Championnats Aisne Automne - CHÂTEAU-THIERRY",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94962",
+      "niveau": "D",
+      "libelle": "Championnats U13 d'Automne - Web Confront@tion - CORBEIL-ESSONNES",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94836",
+      "niveau": "D",
+      "libelle": "Meeting Maitres les 100 ans du club 1926-2026 - CREIL",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94995",
+      "niveau": "D",
+      "libelle": "Racing Tour 3 - DÉCINES-CHARPIEU",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94389",
+      "niveau": "D",
+      "libelle": "Championnats de la Manche Hiver - Jour 1 - GRANVILLE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95101",
+      "niveau": "D",
+      "libelle": "District n°4 - Nord Finistère - LANDERNEAU",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95002",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Hiver 54 - LANEUVEVILLE-DEVANT-NANCY",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95286",
+      "niveau": "D",
+      "libelle": "Circuit Départemental du Demi-fond - LE BOUSCAT",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94666",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Automne U14 et + - LOUDÉAC",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95196",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Départementale d'Automne du CD78 - MANTES-LA-VILLE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94116",
+      "niveau": "D",
+      "libelle": "Interclubs Haute-Savoie U11 et moins - MEGÈVE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94117",
+      "niveau": "D",
+      "libelle": "Remplaçants & Equipes Mixtes Interclubs U11 - Haute-Savoie - MEGÈVE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94633",
+      "niveau": "D",
+      "libelle": "Meeting des Maîtres - Megève Natation - MEGÈVE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94634",
+      "niveau": "D",
+      "libelle": "11e Meeting de Megève Natation - MEGÈVE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95354",
+      "niveau": "D",
+      "libelle": "Challenge des Pitchouns n°2 - NIORT",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "95149",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux de la Somme - PÉRONNE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94897",
+      "niveau": "D",
+      "libelle": "Challenge U11 - 2e Etape - SALBRIS",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94377",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d'Automne U13 - SARCELLES",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94730",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux TC - THIONVILLE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94597",
+      "niveau": "D",
+      "libelle": "Championnats U11 - Drôme/Ardèche - Zone Nord - VALENCE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94598",
+      "niveau": "D",
+      "libelle": "Challenge Avenirs - Drôme/Ardèche - Zone Nord - VALENCE",
+      "dateIso": "2026-11-14"
+    },
+    {
+      "competitionId": "94929",
+      "niveau": "R",
+      "libelle": "Interclubs TC HDF - Secteur Somme - Plot 1 - ACHICOURT",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95039",
+      "niveau": "R",
+      "libelle": "Interclubs Régionaux Toutes Catégories - BASTIA",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95040",
+      "niveau": "R",
+      "libelle": "Course des Remplaçants IC Corse - BASTIA",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95082",
+      "niveau": "R",
+      "libelle": "Interclubs Toutes Catégories - Région Sud - Poule A - MONACO",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94547",
+      "niveau": "D",
+      "libelle": "Interclubs - Toutes Catégories 47/40 - AGEN",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95242",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs - Toutes Catégories 47/40 - AGEN",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95116",
+      "niveau": "D",
+      "libelle": "Championnat Départemental - ASNIÈRES-SUR-SEINE",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95088",
+      "niveau": "D",
+      "libelle": "Championnat de la Manche Hiver - Jour 2 - AVRANCHES",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95017",
+      "niveau": "D",
+      "libelle": "MCA 7 - Bordeaux Tissot - BORDEAUX",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94522",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux - BOURGES",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94273",
+      "niveau": "D",
+      "libelle": "Interclubs Toutes Catégories - Poule C - CARROS",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95190",
+      "niveau": "D",
+      "libelle": "Interclubs Avenirs - CASTELNAUDARY",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95239",
+      "niveau": "D",
+      "libelle": "Interclubs Avenirs Mixtes - CASTELNAUDARY",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95100",
+      "niveau": "D",
+      "libelle": "District n°4 - Sud Finistère - CHATEAULIN",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95081",
+      "niveau": "D",
+      "libelle": "Championnats Interclubs - GAP",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95107",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux TC – Poule C - ISTRES",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94644",
+      "niveau": "D",
+      "libelle": "Départementaux d'Automne des Maîtres Open - LAVAL",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95064",
+      "niveau": "D",
+      "libelle": "4e Rencontre Avenirs - PACY-SUR-EURE",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95183",
+      "niveau": "D",
+      "libelle": "Coupe Paillieux – 1ère Etape - PARIS",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95270",
+      "niveau": "D",
+      "libelle": "Challenge Avenirs - 1ère Etape - PARIS",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95018",
+      "niveau": "D",
+      "libelle": "MCA 7 - Pessac - PESSAC",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94599",
+      "niveau": "D",
+      "libelle": "Championnats U11 - Drôme/Ardèche - Zone Sud - PIERRELATTE",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94600",
+      "niveau": "D",
+      "libelle": "Challenge Avenirs - Drôme/Ardèche - Zone Sud - PIERRELATTE",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95205",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Départementale d'Automne - CD78 - RAMBOUILLET",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94516",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux de la Marne - REIMS",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95325",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs TC 2026 - REIMS",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94320",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d'Automne 14 ans et + - RENNES",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95143",
+      "niveau": "D",
+      "libelle": "Championnat Départemental d'Automne (12 & 13 ans) - RENNES",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95117",
+      "niveau": "D",
+      "libelle": "Maîtres en Seine - ROUEN",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94484",
+      "niveau": "D",
+      "libelle": "Journée U11 - 2/7 - SAINT-ESTÈVE",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94855",
+      "niveau": "D",
+      "libelle": "Natathlon Avenirs – Plot 2 - SAINT-LOUIS",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94856",
+      "niveau": "D",
+      "libelle": "Interclubs Avenirs - SAINT-LOUIS",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94781",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux Toutes Catégories - SORGUES",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95135",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs Départementaux TC - SORGUES",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94805",
+      "niveau": "D",
+      "libelle": "Interclubs TC - Poule C - TOULON",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "94734",
+      "niveau": "D",
+      "libelle": "Trophées Paule Lacoste #6-2026 - TOULOUSE",
+      "dateIso": "2026-11-15"
+    },
+    {
+      "competitionId": "95223",
+      "niveau": "D",
+      "libelle": "Championnat Départemental des Maîtres (soirée 1) - MARSEILLE",
+      "dateIso": "2026-11-18"
+    },
+    {
+      "competitionId": "95224",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Maîtres (Engagements Séniors) - MARSEILLE",
+      "dateIso": "2026-11-18"
+    },
+    {
+      "competitionId": "95377",
+      "niveau": "D",
+      "libelle": "Championnats de Polynésie 25m. - PIRAE",
+      "dateIso": "2026-11-19"
+    },
+    {
+      "competitionId": "95092",
+      "niveau": "R",
+      "libelle": "Championnat de Guyane Masters en Petit Bassin - SINNAMARY",
+      "dateIso": "2026-11-20"
+    },
+    {
+      "competitionId": "94969",
+      "niveau": "D",
+      "libelle": "Championnats de la Réunion Open 25m - SAINT-PAUL",
+      "dateIso": "2026-11-20"
+    },
+    {
+      "competitionId": "92964",
+      "niveau": "D",
+      "libelle": "Championnat de Guyane en Petit Bassin - SINNAMARY",
+      "dateIso": "2026-11-20"
+    },
+    {
+      "competitionId": "93627",
+      "niveau": "N",
+      "libelle": "21e Meeting National de la Mer Maîtres - CHERBOURG-EN-COTENTIN",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94548",
+      "niveau": "N",
+      "libelle": "Meeting National de Lyon Natation Métropole - LYON",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95152",
+      "niveau": "R",
+      "libelle": "21e Meeting National de la Mer Maîtres - C0 - CHERBOURG-EN-COTENTIN",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "92491",
+      "niveau": "R",
+      "libelle": "Championnats de Nouvelle-Calédonie Open Grand bain  - DUMBÉA",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94973",
+      "niveau": "R",
+      "libelle": "Interclubs Martinique U11 - LE LAMENTIN",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94847",
+      "niveau": "D",
+      "libelle": "Championnats Interdépartementaux Automne - ALBI",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94800",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d'Hiver Juniors/Séniors - ARGENTEUIL",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95287",
+      "niveau": "D",
+      "libelle": "Championnat Automne Open (Web Confront@tion) - ARRAS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94782",
+      "niveau": "D",
+      "libelle": "Web Confront@tion d'Automne - AVIGNON",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94950",
+      "niveau": "D",
+      "libelle": "Web Confrontation  Juniors/Séniors - BÉZIERS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94953",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Masters - BÉZIERS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95378",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Avenirs (2015) - Benjamins - BÉZIERS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94898",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Hiver - BLOIS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95171",
+      "niveau": "D",
+      "libelle": "Départementaux d'Eure-et-Loir - Automne 2026 - BONNEVAL",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95173",
+      "niveau": "D",
+      "libelle": "Challenge d'Automne U11 - BONNEVAL",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95174",
+      "niveau": "D",
+      "libelle": "Départementaux Maitres du 28 - Automne 2026 - BONNEVAL",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95331",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d'Automne - BOURGOIN-JALLIEU",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95375",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Maîtres - BOURGOIN-JALLIEU",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94915",
+      "niveau": "D",
+      "libelle": "Meeting Maitres de Brioude - BRIOUDE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94483",
+      "niveau": "D",
+      "libelle": "Championnat Départemental d'Automne - Pyrénées-Orientales - CANET-EN-ROUSS..",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95412",
+      "niveau": "D",
+      "libelle": "Championnat Départemental d'Automne Maîtres - CD66 - CANET-EN-ROUSSILLON",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95136",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Départementale U13 - CHALLANS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95137",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Vendée (U14 et +) Automne - CHALLANS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95251",
+      "niveau": "D",
+      "libelle": "Championnats du Rhône des Maitres Hiver - CHASSIEU",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94681",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux du Berry - CHÂTEAUROUX",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94727",
+      "niveau": "D",
+      "libelle": "Championnats du Berry Maîtres - CHÂTEAUROUX",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95103",
+      "niveau": "D",
+      "libelle": "Championnats Interdépartementaux Automne Aube/Haute-Marne - CHAUMONT",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95104",
+      "niveau": "D",
+      "libelle": "Championnats Interdépartementaux Aube/Haute-Marne U13 et - - CHAUMONT",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94617",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Automne - CHOLET",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94963",
+      "niveau": "D",
+      "libelle": "2e Meeting Départemental - DRAVEIL",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94983",
+      "niveau": "D",
+      "libelle": "2e Meeting de l'Essonne - Maîtres - DRAVEIL",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95065",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Hiver - ÉVREUX",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95052",
+      "niveau": "D",
+      "libelle": "Championnat Départemental 76 Automne - FÉCAMP",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94908",
+      "niveau": "D",
+      "libelle": "Championnat de l'Oise - GRANDVILLIERS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94472",
+      "niveau": "D",
+      "libelle": "Championnats d'Alsace Hiver 2026 - GUEBWILLER",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94806",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux du Var - HYÈRES",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95253",
+      "niveau": "D",
+      "libelle": "Championnats Dptx d'Automne et Qualificatifs aux CF U13 - LA FERTÉ-BERNARD",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95353",
+      "niveau": "D",
+      "libelle": "Championnats de Gironde Automne - LA TESTE-DE-BUCH",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94974",
+      "niveau": "D",
+      "libelle": "Championnats Martinique U13 - LE LAMENTIN",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95198",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d’Automne - LISIEUX",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94652",
+      "niveau": "D",
+      "libelle": "Championnats Interdépartementaux 25m. Web Confront@tion - LONS-LE-SAUNIER",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95191",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux (Web Confront@tion) - LURE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95194",
+      "niveau": "D",
+      "libelle": "Championnats Maîtres - LURE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95121",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Hiver 71  - MÂCON",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94716",
+      "niveau": "D",
+      "libelle": "Championnats d'Automne Web Confront@tion Ben./Jun./Sén. - MARVILLE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94717",
+      "niveau": "D",
+      "libelle": "Championnat Départemental des Maîtres - MARVILLE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94582",
+      "niveau": "D",
+      "libelle": "Départementaux - U14 à Séniors - MAYENNE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94583",
+      "niveau": "D",
+      "libelle": "Championnat Pass' Compétitions - MAYENNE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94584",
+      "niveau": "D",
+      "libelle": "Web Confront@tion U12/U13 - MAYENNE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94585",
+      "niveau": "D",
+      "libelle": "Natation Adaptée et Handisport - MAYENNE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95258",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Automne - MELLE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94903",
+      "niveau": "D",
+      "libelle": "Championnat des Landes U11 - MIMIZAN",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95069",
+      "niveau": "D",
+      "libelle": "Championnats Départ. Hiver U13  - MORNANT",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94776",
+      "niveau": "D",
+      "libelle": "Championnats des Vosges Hiver Open 25m - NEUFCHÂTEAU",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94882",
+      "niveau": "D",
+      "libelle": "Championnats des Vosges Hiver Open - NEUFCHÂTEAU",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95237",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d’Hiver U13 et + - NEVERS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95238",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Hiver U11 - NEVERS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94274",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Automne U12 et plus - NICE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94901",
+      "niveau": "D",
+      "libelle": "Championnats Web Confront@tion du Gard  - NÎMES",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95184",
+      "niveau": "D",
+      "libelle": "Championnat de Paris – Hiver - 25m - PARIS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95185",
+      "niveau": "D",
+      "libelle": "Championnats d'Automne Open des Maîtres - PARIS",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95056",
+      "niveau": "D",
+      "libelle": "Finale YAOUANK - REDON",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95025",
+      "niveau": "D",
+      "libelle": "Championnats Automne Masters Loire - ROANNE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94606",
+      "niveau": "D",
+      "libelle": "Web Confront@tion - Championnat Départemental - 1ère Journée - ROCHEFORT-S..",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94886",
+      "niveau": "D",
+      "libelle": "Championnats Automne - Aveyron/Lozère - Web Confront@ation - RODEZ",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95105",
+      "niveau": "D",
+      "libelle": "Benjamins 2 (Web Confront@tion) - SAINT-ÉTIENNE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95206",
+      "niveau": "D",
+      "libelle": "Championnat de la Loire Hiver  - U15-U16/Séniors - SAINT-ÉTIENNE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95233",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d'Automne - Web Confront@tion - SAINT-SÉBASTIEN..",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94524",
+      "niveau": "D",
+      "libelle": "Championnats de la Marne d'Automne - SAINTE-MENEHOULD",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94852",
+      "niveau": "D",
+      "libelle": "Critérium Avenirs - SAINTE-MENEHOULD",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95316",
+      "niveau": "D",
+      "libelle": "Championnat Départemental d'Automne des Maitres 25m - SAINTE-MENEHOULD",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94645",
+      "niveau": "D",
+      "libelle": "Championnat du Loiret - Web Confront@tion - SARAN",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94732",
+      "niveau": "D",
+      "libelle": "Championnats de Moselle Automne/Hiver - SARREGUEMINES",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95192",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Départementale - SEDAN",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94118",
+      "niveau": "D",
+      "libelle": "Web Confront@tion Haute-Savoie U12 et plus - SEYNOD",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95146",
+      "niveau": "D",
+      "libelle": "Avenirs - Journée 5 - Zone Centre - SURESNES",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94787",
+      "niveau": "D",
+      "libelle": "Interclubs Interdépartementaux U11 - 65/32 - TARBES",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94563",
+      "niveau": "D",
+      "libelle": "Meeting d'Automne - U15 et plus - TORCY",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94741",
+      "niveau": "D",
+      "libelle": "Championnat Départemental d'Automne - TOULOUSE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94595",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d'Automne Drôme/Ardèche  - VALENCE",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "95248",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Benjamins (Web Confront@tion) - VENELLES",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94895",
+      "niveau": "D",
+      "libelle": "Championnats d'Automne Web Confront@tion - VILLEJUIF",
+      "dateIso": "2026-11-21"
+    },
+    {
+      "competitionId": "94954",
+      "niveau": "R",
+      "libelle": "9e Meeting de l’Anjou - ANGERS",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "92494",
+      "niveau": "R",
+      "libelle": "Super Finale Avenirs - DUMBÉA",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94976",
+      "niveau": "R",
+      "libelle": "Challenge Martinique U14+ - LE LAMENTIN",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94902",
+      "niveau": "D",
+      "libelle": "Championnats du GARD WEBCONFRONTATION - ALES",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95370",
+      "niveau": "D",
+      "libelle": "Championnats du Gard Web Confront@tion - ALES",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95078",
+      "niveau": "D",
+      "libelle": "Avenirs - Journée 5 - Zone Sud - ANTONY",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95085",
+      "niveau": "D",
+      "libelle": "Championnats Tri-départementaux 19/23/87 - AUBUSSON",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94789",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Automne 65/32 - AUCH",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95014",
+      "niveau": "D",
+      "libelle": "Web Confront@tion - Championnat Départemental Cismonte - BASTIA",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95245",
+      "niveau": "D",
+      "libelle": "Intersport Swim Tour - Web Confront@tion d'Automne - 25 m  - BERGERAC",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "93245",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Savoie Automne - CHAMBÉRY",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94570",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Automne - CHÂTELLERAULT",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95089",
+      "niveau": "D",
+      "libelle": "Interclubs U11 de la Manche - CHERBOURG-EN-COTENTIN",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95256",
+      "niveau": "D",
+      "libelle": "6e Journée U8 à U11 - CLERMONT-FERRAND",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95257",
+      "niveau": "D",
+      "libelle": "Championnat Départemental U12/U13 - Web Confront@tion - CLERMONT-FERRAND",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94967",
+      "niveau": "D",
+      "libelle": "Critérium U11 de l'Essonne - CORBEIL-ESSONNES",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94700",
+      "niveau": "D",
+      "libelle": "Journée U11 - CUSSET",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94999",
+      "niveau": "D",
+      "libelle": "Championnat Départemental U13 - FERNEY-VOLTAIRE",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95317",
+      "niveau": "D",
+      "libelle": "Meeting Juniors - FERNEY-VOLTAIRE",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95076",
+      "niveau": "D",
+      "libelle": "Avenirs - Journée 5 - Zone Nord - GENNEVILLIERS",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95357",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux U13 - JOIGNY",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95214",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Hiver - LOCHES",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95319",
+      "niveau": "D",
+      "libelle": "Championnat Départemental d'Automne - MANOSQUE",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94546",
+      "niveau": "D",
+      "libelle": "Championnats Hiver du Lot-et-Garonne - MARMANDE",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95034",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Automne Haute-Loire - MONISTROL-SUR-LOIRE",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95459",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux Automne 25m. - MONT-DE-MARSAN",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "95320",
+      "niveau": "D",
+      "libelle": "Championnats des Pyrénées-Atlantiques - MOURENX",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94607",
+      "niveau": "D",
+      "libelle": "Web Confront@tion - Championnat Départemental - 2e Journée - ROYAN",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94990",
+      "niveau": "D",
+      "libelle": "Meeting de Reprise - SAINT-GIRONS",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94991",
+      "niveau": "D",
+      "libelle": "Meeting de Reprise pour les Maîtres - SAINT-GIRONS",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94867",
+      "niveau": "D",
+      "libelle": "Championnat Départemental - SAINT-YRIEIX-SUR-CHARENTE",
+      "dateIso": "2026-11-22"
+    },
+    {
+      "competitionId": "94892",
+      "niveau": "D",
+      "libelle": "Inter-clubs d'Hiver de Marcq Natation - MARCQ-EN-BAROEUL",
+      "dateIso": "2026-11-24"
+    },
+    {
+      "competitionId": "95053",
+      "niveau": "R",
+      "libelle": "Championnats Hiver Ligue AuRA  - ROMANS-SUR-ISÈRE",
+      "dateIso": "2026-11-27"
+    },
+    {
+      "competitionId": "94979",
+      "niveau": "D",
+      "libelle": "Winter Clash - MONTREUIL",
+      "dateIso": "2026-11-27"
+    },
+    {
+      "competitionId": "95066",
+      "niveau": "D",
+      "libelle": "4e Journée Maîtres - PONT-SAINT-PIERRE",
+      "dateIso": "2026-11-27"
+    },
+    {
+      "competitionId": "95300",
+      "niveau": "R",
+      "libelle": "Championnat Régional U13 - 25m. - SARCELLES",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94678",
+      "niveau": "R",
+      "libelle": "Championnat Régional U13 - 25m. - VALENCIENNES",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94853",
+      "niveau": "D",
+      "libelle": "Meeting U11 - 2e Journée (Secteur 2) - CARMAUX",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95249",
+      "niveau": "D",
+      "libelle": "Championnats Départementaux d'Automne Open Web Confront@tion - CASSIS",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94669",
+      "niveau": "D",
+      "libelle": "District 1 - DINAN",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95418",
+      "niveau": "D",
+      "libelle": "Championnats de l'Orne de Demi-fond TC (U11 compris) - FLERS",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95396",
+      "niveau": "D",
+      "libelle": "7e Meeting Maîtres - FLEURY-LES-AUBRAIS",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94321",
+      "niveau": "D",
+      "libelle": "Championnat Départemental des Maîtres - JANZÉ",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94352",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Maitres (Catégorie C0) - JANZÉ",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95113",
+      "niveau": "D",
+      "libelle": "4e Meeting des Maitres de Montchanin Natation - MONTCHANIN",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95371",
+      "niveau": "D",
+      "libelle": "Animation Avenirs 2018/2019 - NÎMES",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95054",
+      "niveau": "D",
+      "libelle": "Interclubs U11 et -  (Poule Départementale 76) - NOTRE-DAME-DE-GRAVENCHON",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94667",
+      "niveau": "D",
+      "libelle": "District 1 - PAIMPOL",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94668",
+      "niveau": "D",
+      "libelle": "District 1 - SAINT-BRIEUC",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94718",
+      "niveau": "D",
+      "libelle": "Open de Rentrée Avenirs - Poule Saint-Ouen - SAINT-OUEN",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95047",
+      "niveau": "D",
+      "libelle": "Soirée des Maîtres 3 - SOISY-SOUS-MONTMORENCY",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "95057",
+      "niveau": "D",
+      "libelle": "Coupe du Sud N°1 - VÉNISSIEUX",
+      "dateIso": "2026-11-28"
+    },
+    {
+      "competitionId": "94161",
+      "niveau": "N",
+      "libelle": "4e Meeting Alain Vanacker - NANTERRE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95293",
+      "niveau": "D",
+      "libelle": "Trophée U11 - 6e Journée - ACHICOURT",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95234",
+      "niveau": "D",
+      "libelle": "Interclubs U11 - Loire Atlantique - ANCENIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95283",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs U11 - Loire Atlantique - ANCENIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94728",
+      "niveau": "D",
+      "libelle": "2e Challenge U13 - ARGENTON-SUR-CREUSE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94871",
+      "niveau": "D",
+      "libelle": "Rencontre U11 - Découverte - BAUD",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94872",
+      "niveau": "D",
+      "libelle": "Rencontre U11 - Trophée du Nageur Complet - BAUD",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94380",
+      "niveau": "D",
+      "libelle": "Parcours U11 - 3 - BEAUMONT-SUR-OISE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95231",
+      "niveau": "D",
+      "libelle": "Coupe de la Communauté de Communes du Pays de Blain - BLAIN",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95366",
+      "niveau": "D",
+      "libelle": "Interclubs U11 - BORDEAUX",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95350",
+      "niveau": "D",
+      "libelle": "Coupe U11 - BOURG-SAINT-MAURICE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95067",
+      "niveau": "D",
+      "libelle": "Championnat Départemental Interclubs Avenirs - BRETEUIL-SUR-ITON",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95199",
+      "niveau": "D",
+      "libelle": "Nat Avenirs - Etape 4 - CAEN",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95291",
+      "niveau": "D",
+      "libelle": "Trophée U11 - 6e Journée - CALAIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94275",
+      "niveau": "D",
+      "libelle": "Meeting N°2 des Alpes-Maritimes U9 et U10 - CARROS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95216",
+      "niveau": "D",
+      "libelle": "Championnat Départemental U11 - 1ère étape - CHAMBRAY-LES-TOURS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94768",
+      "niveau": "D",
+      "libelle": "U11 - Plot O - Poule Sud (Matin) - CHARTRES-DE-BRETAGNE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94769",
+      "niveau": "D",
+      "libelle": "U11 - Plot O - Poule Nord (Après-midi) - CHARTRES-DE-BRETAGNE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95277",
+      "niveau": "D",
+      "libelle": "Challenge 1 Avenirs - COMBS-LA-VILLE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94379",
+      "niveau": "D",
+      "libelle": "Parcours U11 - 3 - CORMEILLES-EN-PARISIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94916",
+      "niveau": "D",
+      "libelle": "Interclubs U11 - CRÉTEIL",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94918",
+      "niveau": "D",
+      "libelle": "Interclubs Mixtes U11 - CRÉTEIL",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94919",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs U11 - CRÉTEIL",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95292",
+      "niveau": "D",
+      "libelle": "Trophée U11 - 6e Journée - DIVION",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94586",
+      "niveau": "D",
+      "libelle": "Interclubs U11 - ÉVRON",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94588",
+      "niveau": "D",
+      "libelle": "Interclubs U11 Course des remplaçants - ÉVRON",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95398",
+      "niveau": "D",
+      "libelle": "8e Meeting Jeunes - FLEURY-LES-AUBRAIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94378",
+      "niveau": "D",
+      "libelle": "Parcours U11 - 3 - FRANCONVILLE-LA-GARENNE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95453",
+      "niveau": "D",
+      "libelle": "Interclubs U11 - Pyrénées-Atlantiques - HENDAYE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95454",
+      "niveau": "D",
+      "libelle": "Interclubs U11 - 64 (Équipes Mixtes et Remplaçants) - HENDAYE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95351",
+      "niveau": "D",
+      "libelle": "Circuit Avenirs n°4 - Secteur 2 - LA NORVILLE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95448",
+      "niveau": "D",
+      "libelle": "Interclubs U11 du Finistère - LANDERNEAU",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95255",
+      "niveau": "D",
+      "libelle": "INTERCLUBS DEPARTEMENTAUX U11-AVENIRS REMPLACANTS - LE LUDE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95484",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux U11 - Avenirs - LE LUDE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95349",
+      "niveau": "D",
+      "libelle": "Circuit Avenirs n°4 - Secteur 1 - LES ULIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94692",
+      "niveau": "D",
+      "libelle": "Interclubs Avenirs - LINGOLSHEIM",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94693",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants Interclubs Avenirs CD67 - LINGOLSHEIM",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94694",
+      "niveau": "D",
+      "libelle": "Interclubs Mixtes Avenirs - LINGOLSHEIM",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95306",
+      "niveau": "D",
+      "libelle": "Championnats de Vendée Masters - LUÇON",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95307",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux U11 Vendée - LUÇON",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95309",
+      "niveau": "D",
+      "libelle": "Criteriums Avenirs Vendée - LUÇON",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95271",
+      "niveau": "D",
+      "libelle": "Challenge 1 Avenirs  - MEAUX",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95087",
+      "niveau": "D",
+      "libelle": "Meeting M4 - Circuit de l'Arc Atlantique - MONT-DE-MARSAN",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94931",
+      "niveau": "D",
+      "libelle": "Meeting U11 - 2e Journée - MONTAUBAN",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95352",
+      "niveau": "D",
+      "libelle": "Circuit Avenirs n°4 - Secteur 3 - MONTGERON",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94653",
+      "niveau": "D",
+      "libelle": "Interclubs U11 District - MORBIER",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95462",
+      "niveau": "D",
+      "libelle": "Championnat Départemental U11 et moins - ORANGE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94808",
+      "niveau": "D",
+      "libelle": "CHALLENGES AVENIRS N°1 - SAINT-TROPEZ",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95210",
+      "niveau": "D",
+      "libelle": "Interclubs Départementaux Avenirs - SAUMUR",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95506",
+      "niveau": "D",
+      "libelle": "Course des Remplaçants IC Avenirs - SAUMUR",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95507",
+      "niveau": "D",
+      "libelle": "Challenge Avenirs et + - THOUARS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95545",
+      "niveau": "D",
+      "libelle": "Challenge Avenirs et + - Courses Individuelles - THOUARS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94719",
+      "niveau": "D",
+      "libelle": "Open de Rentrée Avenirs - Poule Tremblay - TREMBLAY-EN-FRANCE",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "94276",
+      "niveau": "D",
+      "libelle": "Meeting N°2 des Alpes-Maritimes U9 et U10 - VALLAURIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95381",
+      "niveau": "D",
+      "libelle": "Tests initiaux de pré-compétition U8 - Alpes Maritimes - VALLAURIS",
+      "dateIso": "2026-11-29"
+    },
+    {
+      "competitionId": "95372",
+      "niveau": "D",
+      "libelle": "Triathlon Avenirs 2016/2017 - VILLENEUVE-LÈS-AVIGNON",
+      "dateIso": "2026-11-29"
+    }
+  ]
+}
