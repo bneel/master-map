@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2027-01-01T18:45:34.534Z",
+  "generatedAt": "2027-01-01T22:37:59.269Z",
   "scraperRuns": [
+    {
+      "scrapedAt": "2027-01-01T22:37:59.269Z",
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "updated": 0
+      }
+    },
     {
       "scrapedAt": "2027-01-01T18:45:34.534Z",
       "counts": {
@@ -3797,30 +3805,6 @@
           "championnatFrance": false,
           "bassin": 25,
           "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94537"
-        }
-      ],
-      "removed": [],
-      "updated": []
-    },
-    {
-      "scrapedAt": "2026-10-03T19:44:18.809Z",
-      "counts": {
-        "added": 1,
-        "removed": 0,
-        "updated": 0
-      },
-      "added": [
-        {
-          "id": "94453",
-          "nom": "Championnat Départemental Hiver des Maîtres",
-          "ville": "SAINT-POL-SUR-MER",
-          "dateDebut": "2026-10-31",
-          "dateFin": "2026-10-31",
-          "niveau": "D",
-          "niveauLibelle": "Départemental",
-          "championnatFrance": false,
-          "bassin": 25,
-          "url": "https://www.liveffn.com/cgi-bin/index.php?competition=94453"
         }
       ],
       "removed": [],
