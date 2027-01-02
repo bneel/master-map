@@ -1,35 +1,8 @@
 {
-  "generatedAt": "2027-01-01T22:38:23.004Z",
+  "generatedAt": "2027-01-02T17:16:50.750Z",
   "season": "2026-2027",
   "rule": "N-1 obligatoire + au moins 2 présences sur les 4 dernières saisons",
   "predictions": [
-    {
-      "id": "habituelle-T_D_allier_championnat-2027-01",
-      "type": "tournant",
-      "nom": "Championnats Open d'Allier Maitres",
-      "ville": null,
-      "lat": 46.3328297,
-      "lon": 3.2663477,
-      "niveau": "D",
-      "niveauLibelle": "Départemental",
-      "championnatFrance": false,
-      "bassin": 25,
-      "month": "01",
-      "monthLabel": "janvier",
-      "moment": "début",
-      "expectedDate": "2027-01-01",
-      "dispersionDays": 18,
-      "seasonsSeen": [
-        "2025-2026",
-        "2024-2025"
-      ],
-      "consecutiveStreak": 2,
-      "seasonsLabel": "2026, 2025",
-      "recentCities": [
-        "MOULINS",
-        "GANNAT"
-      ]
-    },
     {
       "id": "habituelle-V_TRAPPES_D-2027-01",
       "type": "ville",
